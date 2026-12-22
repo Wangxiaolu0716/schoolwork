@@ -1,0 +1,46 @@
+name: Validate
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install build dependencies
+        run: python3 -m pip install -r requirements-dev.txt
+
+      - name: Check userscript syntax
+        run: node --check icve_userscript.user.js
+
+      - name: Rebuild userscript and check it is in sync
+        run: |
+          node src/build_userscript.js
+          git diff --exit-code -- icve_userscript.user.js
+
+      - name: Rebuild Excel/CSV
+        run: python3 src/build_release_files.py
+
+      - name: Check CSV is in sync
+        run: git diff --exit-code -- icve_bank.csv
+
+      - name: Validate bank integrity
+        run: python3 src/validate_bank.py

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         智慧职教 SPOC 题库助手（诊断 / 自动作答 / 抓答案）
 // @namespace    local.icve.bank.helper
-// @version      1.1.2
+// @version      1.2.0
 // @description  智慧职教 zjy2.icve.com.cn：诊断当前页面、按内置/导入题库自动填答（自适应题目与选项乱序、按作业答案版本）、抓取详情页官方正确答案、导入导出题库 JSON。
 // @author       @超级宅王小路
 // @match        https://zjy2.icve.com.cn/study/*
@@ -19,7 +19,7 @@
   'use strict';
   if (window.top !== window) return;
 
-  const VERSION = '1.1.2';
+  const VERSION = '1.2.0';
   const PANEL_ID = 'ibh-panel';
   const USER_BANK_KEY = 'icveBankHelper.userBank.v1';
   const POS_KEY = 'icveBankHelper.panelPos.v1';
@@ -666,6 +666,7 @@
           <button type="button" class="ibh-act" data-act="submit">提交</button>
           <button type="button" class="ibh-act" data-act="export">导出题库</button>
           <button type="button" class="ibh-act" data-act="import">导入题库</button>
+          <button type="button" class="ibh-act" data-act="clear" title="清空浏览器里保存的附加题库">清空附加</button>
         </div>
         <input type="file" id="ibh-file" accept=".json,application/json" style="display:none">
         <div class="ibh-tip">作者：@超级宅王小路 · 「一键作答」只填不交；「提交」会转点站内提交作业与确认框；「抓取答案」读取详情页官方答案并存入本地题库。</div>
@@ -687,6 +688,22 @@
     wrap.querySelector('[data-act="import"]').addEventListener('click', () => {
       const f = wrap.querySelector('#ibh-file');
       if (f) f.click();
+    });
+    wrap.querySelector('[data-act="clear"]').addEventListener('click', () => {
+      if (!userItems.length) {
+        log('附加题库已经是空的');
+        return;
+      }
+      let ok = false;
+      try {
+        ok = window.confirm('清空浏览器里保存的附加题库？内置题库不受影响，此操作不可恢复。');
+      } catch (e) { ok = false; }
+      if (!ok) return;
+      userItems = [];
+      saveUserItems(userItems);
+      rebuildBank();
+      refreshStatus();
+      log('已清空附加题库；当前合并 ' + bank.all.length + ' 题');
     });
 
     const file = wrap.querySelector('#ibh-file');

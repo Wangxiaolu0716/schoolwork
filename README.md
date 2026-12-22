@@ -6,6 +6,7 @@
 
 ## 更新记录
 
+- **v1.2.0**：仓库加入用户脚本模板、用户脚本/Excel/CSV 构建脚本、校验脚本与 GitHub Actions；面板新增「清空附加」按钮。
 - **v1.1.2**：浏览器本地附加题库里与内置题库题干相同、答案相同的重复条目，在合并时自动忽略，不再重复计数；同时修正 TR_ 系列作业的名称识别。
 - 题库由 400 道复习题（去重）+ 本次新增 **44 道作业题**组成，共 **444 题**。
 - 作业列表 **20 份作业已全部覆盖**：复习题1/2、模块二～模块七作业1（客观题）、TR_1～TR_6、第1～第6次作业（共用）；其中第1次作业通过已有作答记录补入了 16 道客观题（1 道问答题未收）。
@@ -22,6 +23,7 @@
 - **按作业匹配答案版本**：同一题干在个别作业中答案不同时，自动选择当前作业对应的答案版本。
 - **抓取答案**：提交后进入详情页，自动抓取官方正确答案并合并进本地题库。
 - **题库管理**：导入 / 导出 JSON，支持继续补充新作业。
+- **清空附加**：清空浏览器里保存的附加题库；内置题库不受影响。
 
 ## 安装
 
@@ -50,10 +52,34 @@
 
 | 文件 | 说明 |
 |---|---|
-| `icve_userscript.user.js` | 用户脚本 v1.1.2（内置 444 题题库与答案版本） |
+| `icve_userscript.user.js` | 用户脚本 v1.2.0（内置 444 题题库与答案版本） |
 | `icve_bank.xlsx` | Excel：全部去重 444 题、新增作业题 44 题、复习题原卷、来源统计、答案版本 |
 | `icve_bank.json` | 去重题库 JSON（含 `variants` 按作业答案版本） |
 | `icve_bank.csv` | 去重题库 CSV（444 题） |
+
+## 重建 / 校验（维护）
+
+`icve_bank.json` 是题库数据源；修改后可以直接重建发布文件：
+
+```bash
+# 1. 重建用户脚本
+node src/build_userscript.js
+
+# 2. 重建 Excel / CSV（需要 xlsxwriter）
+python -m pip install -r requirements-dev.txt
+python src/build_release_files.py
+
+# 3. 校验题库、CSV、xlsx 与内置题库
+python src/validate_bank.py
+node --check icve_userscript.user.js
+```
+
+- `src/icve_userscript.template.js`：用户脚本模板（`__BANK_JSON__` 占位符）
+- `src/build_userscript.js`：把 `icve_bank.json` 嵌入模板，生成 `icve_userscript.user.js`
+- `src/build_release_files.py`：生成 `icve_bank.xlsx` 与 `icve_bank.csv`
+- `src/validate_bank.py`：检查题库结构、答案版本、CSV、xlsx 和内置题库是否同步
+- `src/data/official_review_408.json`：官方复习题1/2 原始 408 题，用于 Excel 中的复习题原卷工作表
+- `.github/workflows/validate.yml`：每次 push / PR 自动检查脚本语法、重建同步和题库完整性
 
 ## 数据说明
 
