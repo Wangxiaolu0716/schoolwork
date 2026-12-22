@@ -15,6 +15,8 @@
 
 ## 安装
 
+在线安装页：**https://cjzwxl.me/icve-bank-helper/**
+
 1. 在 Edge 扩展商店安装 **ScriptCat**（脚本猫）。
 2. 打开用户脚本地址：
 
