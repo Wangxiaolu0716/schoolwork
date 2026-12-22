@@ -1,5 +1,7 @@
 # 智慧职教 SPOC 题库助手
 
+[![Validate](https://github.com/Wangxiaolu0716/icve-bank-helper/actions/workflows/validate.yml/badge.svg)](https://github.com/Wangxiaolu0716/icve-bank-helper/actions/workflows/validate.yml)
+
 作者：[@超级宅王小路](https://github.com/Wangxiaolu0716)
 
 用于智慧职教 `zjy2.icve.com.cn` 学习空间的 Edge / ScriptCat 用户脚本，内置《工业互联网导论》复习题与作业题，去重后共 **444 题**。
