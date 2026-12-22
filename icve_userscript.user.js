@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         智慧职教 SPOC 题库助手（诊断 / 自动作答 / 抓答案）
 // @namespace    local.icve.bank.helper
-// @version      1.1.1
+// @version      1.1.2
 // @description  智慧职教 zjy2.icve.com.cn：诊断当前页面、按内置/导入题库自动填答（自适应题目与选项乱序、按作业答案版本）、抓取详情页官方正确答案、导入导出题库 JSON。
 // @author       @超级宅王小路
 // @match        https://zjy2.icve.com.cn/study/*
@@ -19,7 +19,7 @@
   'use strict';
   if (window.top !== window) return;
 
-  const VERSION = '1.1.1';
+  const VERSION = '1.1.2';
   const PANEL_ID = 'ibh-panel';
   const USER_BANK_KEY = 'icveBankHelper.userBank.v1';
   const POS_KEY = 'icveBankHelper.panelPos.v1';
@@ -197,9 +197,23 @@
   let bank = buildBank();
 
   function buildBank() {
+    const builtinByStem = new Map();
+    for (const q of builtinItems) {
+      if (q && q.stemKey && !builtinByStem.has(q.stemKey)) builtinByStem.set(q.stemKey, q);
+    }
+    const extraUserItems = [];
+    for (const u of userItems) {
+      if (!u) continue;
+      const b = builtinByStem.get(u.stemKey);
+      // Same-answer copies of a built-in question are redundant. Keep user
+      // items that carry variants or a different answer, so no exam-specific
+      // information is lost.
+      if (b && (!u.variants || !u.variants.length) && sameAnswerSet(b, u)) continue;
+      extraUserItems.push(u);
+    }
     const byId = new Map();
     const noIdItems = [];
-    for (const q of builtinItems.concat(userItems)) {
+    for (const q of builtinItems.concat(extraUserItems)) {
       if (!q) continue;
       if (q.id) byId.set(q.id, q);
       else noIdItems.push(q);
@@ -484,7 +498,7 @@
     for (const line of lines.slice(0, 40)) {
       if (line.length > 40) continue;
       if (/得分|用时|次数|提交时间|批阅|要求|返回/.test(line)) continue;
-      if (/^(复习题|模块|第.+章|.{0,14}(作业|测验|考试|练习))/.test(line)) return line;
+      if (/^(复习题|模块|第.+章|TR_|.{0,14}(作业|测验|考试|练习))/.test(line)) return line;
     }
     return '';
   }
@@ -1079,7 +1093,7 @@
   function init() {
     if (document.getElementById(PANEL_ID)) return;
     ensurePanel();
-    log('题库助手 v' + VERSION + ' 已加载；内置 ' + builtinItems.length + ' 题，附加 ' + userItems.length + ' 题');
+    log('题库助手 v' + VERSION + ' 已加载；内置 ' + builtinItems.length + ' 题，附加 ' + userItems.length + ' 题，合并后 ' + bank.all.length + ' 题');
     refreshStatus();
     tick();
     setInterval(tick, 1500);
