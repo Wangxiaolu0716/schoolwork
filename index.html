@@ -74,16 +74,16 @@
 </head>
 <body>
 <main class="wrap">
-  <span class="eyebrow">Edge · ScriptCat 用户脚本</span>
+  <span class="eyebrow">Edge · ScriptCat 用户脚本 · 444 题</span>
   <h1>智慧职教 SPOC 题库助手</h1>
-  <p class="sub">内置《工业互联网导论》复习题 408 题，支持页面诊断、按文字匹配自动作答、抓取详情页官方答案与题库导入导出。选项乱序不受影响。</p>
+  <p class="sub">内置《工业互联网导论》题库 444 题（复习题 + 作业题），支持文字匹配自动作答、按作业答案版本、抓取详情页官方答案与题库导入导出。选项乱序不受影响。</p>
 
   <div class="actions">
     <a class="btn primary" href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_userscript.user.js">安装脚本（ScriptCat）</a>
     <a class="btn ghost" href="https://github.com/Wangxiaolu0716/icve-bank-helper">查看 GitHub 仓库</a>
     <a class="btn ghost" href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_bank.xlsx">下载题库 Excel</a>
   </div>
-  <p class="hint">点「安装脚本」后，装有 ScriptCat 的 Edge 会自动弹出安装页，点右上角「安装」即可。没装 ScriptCat 请先到 Edge 扩展商店安装它。</p>
+  <p class="hint">点「安装脚本」后，装有 ScriptCat 的 Edge 会自动弹出安装页，点右上角「安装」即可。没装 ScriptCat 请先到 Edge 扩展商店安装它。装过旧版可重新打开安装页升级。</p>
 
   <section class="card">
     <h2>三步使用</h2>
@@ -98,9 +98,11 @@
     <h2>主要功能</h2>
     <div class="grid">
       <div class="feat"><h3>文字匹配，乱序无忧</h3><p>先按题目 ID，再按题干文字匹配；答案按正确选项文字匹配当前选项，不看 A/B/C/D 顺序。</p></div>
+      <div class="feat"><h3>按作业匹配答案版本</h3><p>同一题干在不同作业中答案不一致时，按当前作业 ID 匹配对应答案版本。</p></div>
       <div class="feat"><h3>一键作答</h3><p>作答页只填不交；需要提交时可再点面板的「提交」。</p></div>
       <div class="feat"><h3>自动抓答案</h3><p>提交后进入查看详情页，自动抓取官方正确答案和解析，合并进本地题库。</p></div>
-      <div class="feat"><h3>内置 408 题</h3><p>去重后 400 题；已按官方《复习题1》《复习题2》Word 文档校对。</p></div>
+      <div class="feat"><h3>内置 444 题</h3><p>原有复习题去重 400 题 + 本次作业新增 44 题；支持按作业答案版本。</p></div>
+      <div class="feat"><h3>持续更新</h3><p>脚本已配置更新地址，版本升级后 ScriptCat 可自动检测更新。</p></div>
     </div>
   </section>
 
@@ -109,10 +111,8 @@
     <div class="links">
       <a href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_userscript.user.js">用户脚本 .user.js</a>
       <a href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_bank.xlsx">Excel 题库</a>
-      <a href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_bank_400.json">去重 JSON</a>
-      <a href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_bank_408.json">全量 JSON</a>
-      <a href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_bank_400.csv">去重 CSV</a>
-      <a href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_bank_408.csv">全量 CSV</a>
+      <a href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_bank.json">去重 JSON</a>
+      <a href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_bank.csv">去重 CSV</a>
     </div>
   </section>
 

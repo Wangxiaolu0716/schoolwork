@@ -1,9 +1,203 @@
 {
   "meta": {
-    "name": "智慧职教 SPOC 工业互联网导论 复习题题库（去重，以官方 Word 校对）",
-    "generatedAt": "2026-12-22T19:20:28.494547",
-    "total": 400,
-    "source": "官方《复习题1》《复习题2》Word 文档"
+    "name": "智慧职教 SPOC 工业互联网导论 题库（复习题 + 作业题）",
+    "generatedAt": "2026-12-22T22:33:08+08:00",
+    "total": 444,
+    "officialUnique": 400,
+    "newUniqueFromAssignments": 44,
+    "variantEntries": 27,
+    "variants": 43,
+    "subjectiveSkipped": 4,
+    "unavailable": [
+      {
+        "name": "第1次作业（共用）",
+        "examId": "B0A82967-873E-1B4B-E83D-365DBA5C2448",
+        "reason": "0 次作答记录，无查看答案入口"
+      }
+    ],
+    "sources": {
+      "模块五作业1（客观题）": {
+        "sourceKey": "m5",
+        "examId": "8A42EFEC-90D1-4714-98CA-86838417129A",
+        "taskId": "7B44872C-CFE5-4432-A26D-573359FE9CB7",
+        "totalItems": 11,
+        "objectiveItems": 11,
+        "subjectiveSkipped": 0,
+        "usedForBase": 2,
+        "newUniqueWithBase": 2
+      },
+      "模块六作业1（客观题）": {
+        "sourceKey": "m6",
+        "examId": "39AA654F-BC6B-4B21-B09F-163890834525",
+        "taskId": "E69736FC-5EBB-4CCC-8541-2E65F2FCA57A",
+        "totalItems": 20,
+        "objectiveItems": 20,
+        "subjectiveSkipped": 0,
+        "usedForBase": 1,
+        "newUniqueWithBase": 1
+      },
+      "模块七作业1（客观题）": {
+        "sourceKey": "m7",
+        "examId": "99CDE7B2-9628-4799-8D47-F3D41D85645B",
+        "taskId": "6CAD89A7-8062-48BD-B1D8-C07FD6003EB1",
+        "totalItems": 7,
+        "objectiveItems": 7,
+        "subjectiveSkipped": 0,
+        "usedForBase": 0,
+        "newUniqueWithBase": 0
+      },
+      "模块四作业1（客观题）": {
+        "sourceKey": "m4",
+        "examId": "2A2DBF5D-C7D9-4E23-98E8-51D0761CE46D",
+        "taskId": "D58EDCD3-F0B2-46FD-86AC-ED9831BC4BB0",
+        "totalItems": 21,
+        "objectiveItems": 20,
+        "subjectiveSkipped": 1,
+        "usedForBase": 0,
+        "newUniqueWithBase": 0
+      },
+      "模块三作业1（客观题）": {
+        "sourceKey": "m3",
+        "examId": "14EFF940-B72C-43D2-B0B6-7D0B727D62F1",
+        "taskId": "DA595269-6B08-437B-9648-FBA7440FA0A2",
+        "totalItems": 29,
+        "objectiveItems": 29,
+        "subjectiveSkipped": 0,
+        "usedForBase": 9,
+        "newUniqueWithBase": 9
+      },
+      "模块二作业1（客观题）": {
+        "sourceKey": "m2",
+        "examId": "8035BEE7-E72D-4E8A-A6E5-3F3A97B9A5D2",
+        "taskId": "09E71E77-6ED9-4B5F-BA54-2811A5B40CAC",
+        "totalItems": 18,
+        "objectiveItems": 18,
+        "subjectiveSkipped": 0,
+        "usedForBase": 0,
+        "newUniqueWithBase": 0
+      },
+      "第6次作业（共用）": {
+        "sourceKey": "hw6",
+        "examId": "B0A82967-873E-1B4B-783D-37093AAC486F",
+        "taskId": "1BF0951D-96EA-4EF8-8AA2-ED13E54F1B09",
+        "totalItems": 20,
+        "objectiveItems": 20,
+        "subjectiveSkipped": 0,
+        "usedForBase": 0,
+        "newUniqueWithBase": 0
+      },
+      "第4次作业（共用）": {
+        "sourceKey": "hw4",
+        "examId": "B0A82967-873E-1B4B-583D-36E795446122",
+        "taskId": "8DEEF9C2-A7A2-4640-8A27-2810B823A7FF",
+        "totalItems": 33,
+        "objectiveItems": 32,
+        "subjectiveSkipped": 1,
+        "usedForBase": 0,
+        "newUniqueWithBase": 0
+      },
+      "第5次作业（共用）": {
+        "sourceKey": "hw5",
+        "examId": "B0A82967-873E-1B4B-683D-36F58949F617",
+        "taskId": "407840CA-DF82-437F-A460-874722893695",
+        "totalItems": 20,
+        "objectiveItems": 20,
+        "subjectiveSkipped": 0,
+        "usedForBase": 0,
+        "newUniqueWithBase": 0
+      },
+      "第3次作业（共用）": {
+        "sourceKey": "hw3",
+        "examId": "B0A82967-873E-1B4B-383D-36C7A467DF94",
+        "taskId": "99EEBC06-B7D6-4FDF-A703-804C8348F238",
+        "totalItems": 23,
+        "objectiveItems": 22,
+        "subjectiveSkipped": 1,
+        "usedForBase": 0,
+        "newUniqueWithBase": 0
+      },
+      "第2次作业（共用）": {
+        "sourceKey": "hw2",
+        "examId": "B0A82967-873E-1B4B-183D-36A3BD16EFF2",
+        "taskId": "BC58AAC0-19FF-4CAB-862F-51D88EAA8E00",
+        "totalItems": 38,
+        "objectiveItems": 37,
+        "subjectiveSkipped": 1,
+        "usedForBase": 0,
+        "newUniqueWithBase": 0
+      },
+      "TR_6": {
+        "sourceKey": "tr6",
+        "examId": "4CF4B969-E8BC-49A4-B4AE-7E379F8C2BCE",
+        "taskId": "61058ED8-2818-4263-8908-B3EBE0460398",
+        "totalItems": 20,
+        "objectiveItems": 20,
+        "subjectiveSkipped": 0,
+        "usedForBase": 13,
+        "newUniqueWithBase": 13
+      },
+      "TR_5": {
+        "sourceKey": "tr5",
+        "examId": "E2C7F524-8ED7-4800-8D69-ED201AE9AF1F",
+        "taskId": "1F9B57D0-878C-4FEF-9A85-161A7DC6F605",
+        "totalItems": 20,
+        "objectiveItems": 20,
+        "subjectiveSkipped": 0,
+        "usedForBase": 4,
+        "newUniqueWithBase": 4
+      },
+      "TR_4": {
+        "sourceKey": "tr4",
+        "examId": "458FB266-1D9A-4E17-A224-78A418FCC32B",
+        "taskId": "CC861011-03C3-47B2-A3F6-ECE9884A12D4",
+        "totalItems": 32,
+        "objectiveItems": 32,
+        "subjectiveSkipped": 0,
+        "usedForBase": 4,
+        "newUniqueWithBase": 4
+      },
+      "TR_3": {
+        "sourceKey": "tr3",
+        "examId": "E097397B-F1D9-4909-8B29-28878CFE5D08",
+        "taskId": "9C61CA14-8D4B-4601-BA78-4A86BD20A6FB",
+        "totalItems": 23,
+        "objectiveItems": 23,
+        "subjectiveSkipped": 0,
+        "usedForBase": 4,
+        "newUniqueWithBase": 4
+      },
+      "TR_2": {
+        "sourceKey": "tr2",
+        "examId": "96D94364-BA4E-4C8C-859D-25A45952828C",
+        "taskId": "A95CA858-E3D4-4B8E-AD77-F9FF016150E6",
+        "totalItems": 37,
+        "objectiveItems": 37,
+        "subjectiveSkipped": 0,
+        "usedForBase": 7,
+        "newUniqueWithBase": 7
+      },
+      "TR_1": {
+        "sourceKey": "tr1",
+        "examId": "542E2901-C661-45C8-93B7-77C19DBB5B5E",
+        "taskId": "2917F9B7-424C-4D4B-8F01-7E68495768E9",
+        "totalItems": 16,
+        "objectiveItems": 16,
+        "subjectiveSkipped": 0,
+        "usedForBase": 0,
+        "newUniqueWithBase": 0
+      }
+    },
+    "rawRows": 384,
+    "officialSources": [
+      "复习题1（官方 Word）",
+      "复习题2（官方 Word）"
+    ],
+    "notes": [
+      "题库按题干精确去重；平台题干存在错别字/更新差异时会保留独立条目以便匹配。",
+      "部分同一题干在“第1～6次作业（共用）”与 TR/复习题中的平台答案不同；前者已在 variants 中保留，脚本按当前作业 ID 优先匹配。",
+      "主观题（问答题）未加入，用户已确认不需要简答题。",
+      "第1次作业（共用）无作答记录，无法直接取答案；题库不伪造该作业的答案。"
+    ]
   },
   "questions": [
     {
@@ -6798,6 +6992,132 @@
       ],
       "occurrenceIds": [
         "24EA4B46-3883-4C98-801C-B3DD4C40B464"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-183D-36A3BDAD6698",
+          "examId": "B0A82967-873E-1B4B-183D-36A3BD16EFF2",
+          "taskId": "BC58AAC0-19FF-4CAB-862F-51D88EAA8E00",
+          "source": "第2次作业（共用）",
+          "sourceKey": "hw2",
+          "no": 16,
+          "answer": "B",
+          "answerTexts": [
+            "中国工业互联网联盟"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "美国工业互联网联盟"
+            },
+            {
+              "key": "B",
+              "text": "中国工业互联网联盟"
+            },
+            {
+              "key": "C",
+              "text": "德国“工业4.0平台”"
+            },
+            {
+              "key": "D",
+              "text": "英国工业互联网联盟"
+            }
+          ],
+          "fallback": true
+        },
+        {
+          "id": "AB4A4488-1BB5-49F0-9BEA-4EE7DEF14924",
+          "examId": "96D94364-BA4E-4C8C-859D-25A45952828C",
+          "taskId": "A95CA858-E3D4-4B8E-AD77-F9FF016150E6",
+          "source": "TR_2",
+          "sourceKey": "tr2",
+          "no": 5,
+          "answer": "B",
+          "answerTexts": [
+            "中国工业互联网联盟"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "美国工业互联网联盟"
+            },
+            {
+              "key": "B",
+              "text": "中国工业互联网联盟"
+            },
+            {
+              "key": "C",
+              "text": "德国“工业4.0平台”"
+            },
+            {
+              "key": "D",
+              "text": "英国工业互联网联盟"
+            }
+          ],
+          "fallback": true
+        },
+        {
+          "id": "1DFD0754-31CF-441E-A0F8-BFE5D3414C48",
+          "examId": "542E2901-C661-45C8-93B7-77C19DBB5B5E",
+          "taskId": "2917F9B7-424C-4D4B-8F01-7E68495768E9",
+          "source": "TR_1",
+          "sourceKey": "tr1",
+          "no": 7,
+          "answer": "B",
+          "answerTexts": [
+            "中国工业互联网联盟"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "美国工业互联网联盟"
+            },
+            {
+              "key": "B",
+              "text": "中国工业互联网联盟"
+            },
+            {
+              "key": "C",
+              "text": "德国“工业4.0平台”"
+            },
+            {
+              "key": "D",
+              "text": "英国工业互联网联盟"
+            }
+          ],
+          "fallback": true
+        },
+        {
+          "id": "A22D8A95-763A-464A-A2CC-2ADE0AD0C0BA",
+          "examId": "542E2901-C661-45C8-93B7-77C19DBB5B5E",
+          "taskId": "2917F9B7-424C-4D4B-8F01-7E68495768E9",
+          "source": "TR_1",
+          "sourceKey": "tr1",
+          "no": 13,
+          "answer": "B",
+          "answerTexts": [
+            "中国工业互联网联盟"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "美国工业互联网联盟"
+            },
+            {
+              "key": "B",
+              "text": "中国工业互联网联盟"
+            },
+            {
+              "key": "C",
+              "text": "德国“工业4.0平台”"
+            },
+            {
+              "key": "D",
+              "text": "英国工业互联网联盟"
+            }
+          ],
+          "fallback": true
+        }
       ]
     },
     {
@@ -7092,7 +7412,7 @@
         "分层树形"
       ],
       "explanation": "",
-      "stemKey": "对象标识符objectidentifieroid是由iso/iecitut两大国际标准化组织共同提出的标识机制采用结构对对象进行全球无歧义唯一命名一旦命名该名称终生有效",
+      "stemKey": "对象标识符objectidentifieroid是由isoiecitut两大国际标准化组织共同提出的标识机制采用结构对对象进行全球无歧义唯一命名一旦命名该名称终生有效",
       "occurrences": 1,
       "occurrenceNos": [
         165
@@ -7271,6 +7591,70 @@
       ],
       "occurrenceIds": [
         "55534AB6-EFFF-43BD-9BD3-CC306D8521F0"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-583D-36E79603E026",
+          "examId": "B0A82967-873E-1B4B-583D-36E795446122",
+          "taskId": "8DEEF9C2-A7A2-4640-8A27-2810B823A7FF",
+          "source": "第4次作业（共用）",
+          "sourceKey": "hw4",
+          "no": 7,
+          "answer": "A",
+          "answerTexts": [
+            "A美国"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "A美国"
+            },
+            {
+              "key": "B",
+              "text": "B中国"
+            },
+            {
+              "key": "C",
+              "text": "C德国"
+            },
+            {
+              "key": "D",
+              "text": "D日本"
+            }
+          ],
+          "fallback": true
+        },
+        {
+          "id": "A96868DA-F610-4A65-A552-963FC30DC272",
+          "examId": "458FB266-1D9A-4E17-A224-78A418FCC32B",
+          "taskId": "CC861011-03C3-47B2-A3F6-ECE9884A12D4",
+          "source": "TR_4",
+          "sourceKey": "tr4",
+          "no": 12,
+          "answer": "A",
+          "answerTexts": [
+            "A美国"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "A美国"
+            },
+            {
+              "key": "B",
+              "text": "B中国"
+            },
+            {
+              "key": "C",
+              "text": "C德国"
+            },
+            {
+              "key": "D",
+              "text": "D日本"
+            }
+          ],
+          "fallback": true
+        }
       ]
     },
     {
@@ -7959,6 +8343,70 @@
       ],
       "occurrenceIds": [
         "353D6F28-2425-4E8B-B216-B7F1401AFAD8"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-683D-36F58B4B1BBD",
+          "examId": "B0A82967-873E-1B4B-683D-36F58949F617",
+          "taskId": "407840CA-DF82-437F-A460-874722893695",
+          "source": "第5次作业（共用）",
+          "sourceKey": "hw5",
+          "no": 3,
+          "answer": "B",
+          "answerTexts": [
+            "B.V83"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "A. V84"
+            },
+            {
+              "key": "B",
+              "text": "B.V83"
+            },
+            {
+              "key": "C",
+              "text": "C.V82"
+            },
+            {
+              "key": "D",
+              "text": "D. V80"
+            }
+          ],
+          "fallback": true
+        },
+        {
+          "id": "AE7139C5-2A4E-40BB-8C95-5E0029405724",
+          "examId": "E2C7F524-8ED7-4800-8D69-ED201AE9AF1F",
+          "taskId": "1F9B57D0-878C-4FEF-9A85-161A7DC6F605",
+          "source": "TR_5",
+          "sourceKey": "tr5",
+          "no": 2,
+          "answer": "B",
+          "answerTexts": [
+            "B.V83"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "A. V84"
+            },
+            {
+              "key": "B",
+              "text": "B.V83"
+            },
+            {
+              "key": "C",
+              "text": "C.V82"
+            },
+            {
+              "key": "D",
+              "text": "D. V80"
+            }
+          ],
+          "fallback": true
+        }
       ]
     },
     {
@@ -9293,6 +9741,31 @@
       ],
       "occurrenceIds": [
         "6E4BECAD-65BD-4FD7-B3BF-B59E98A13678"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-183D-36A3D11F5632",
+          "examId": "B0A82967-873E-1B4B-183D-36A3BD16EFF2",
+          "taskId": "BC58AAC0-19FF-4CAB-862F-51D88EAA8E00",
+          "source": "第2次作业（共用）",
+          "sourceKey": "hw2",
+          "no": 19,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
       ]
     },
     {
@@ -9356,13 +9829,38 @@
         "正确"
       ],
       "explanation": "",
-      "stemKey": "网络与联接标准主要包括工厂内网络工厂外网络工业设备/产品联网网络设备网络资源管理互联互通等标准",
+      "stemKey": "网络与联接标准主要包括工厂内网络工厂外网络工业设备产品联网网络设备网络资源管理互联互通等标准",
       "occurrences": 1,
       "occurrenceNos": [
         8
       ],
       "occurrenceIds": [
         "1A7B2421-EBBE-4F55-A0F2-B02D682B3E12"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-183D-36A3CC61FF83",
+          "examId": "B0A82967-873E-1B4B-183D-36A3BD16EFF2",
+          "taskId": "BC58AAC0-19FF-4CAB-862F-51D88EAA8E00",
+          "source": "第2次作业（共用）",
+          "sourceKey": "hw2",
+          "no": 28,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
       ]
     },
     {
@@ -9433,6 +9931,31 @@
       ],
       "occurrenceIds": [
         "4557C867-A0F6-43D8-BC75-A4825B3D79D9"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-183D-36A3D0831EF6",
+          "examId": "B0A82967-873E-1B4B-183D-36A3BD16EFF2",
+          "taskId": "BC58AAC0-19FF-4CAB-862F-51D88EAA8E00",
+          "source": "第2次作业（共用）",
+          "sourceKey": "hw2",
+          "no": 27,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
       ]
     },
     {
@@ -9468,6 +9991,31 @@
       ],
       "occurrenceIds": [
         "59BDFC0B-4C52-4DAA-BF09-2BD91FC8DA43"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-183D-36A3CF47D1D0",
+          "examId": "B0A82967-873E-1B4B-183D-36A3BD16EFF2",
+          "taskId": "BC58AAC0-19FF-4CAB-862F-51D88EAA8E00",
+          "source": "第2次作业（共用）",
+          "sourceKey": "hw2",
+          "no": 25,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
       ]
     },
     {
@@ -9678,6 +10226,54 @@
       ],
       "occurrenceIds": [
         "61B8CDAB-261C-44A3-8F7E-02900BDD2DFF"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-583D-36E79AC6C24F",
+          "examId": "B0A82967-873E-1B4B-583D-36E795446122",
+          "taskId": "8DEEF9C2-A7A2-4640-8A27-2810B823A7FF",
+          "source": "第4次作业（共用）",
+          "sourceKey": "hw4",
+          "no": 25,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        },
+        {
+          "id": "B0A82967-873E-1B4B-183D-36A3CAD979F5",
+          "examId": "B0A82967-873E-1B4B-183D-36A3BD16EFF2",
+          "taskId": "BC58AAC0-19FF-4CAB-862F-51D88EAA8E00",
+          "source": "第2次作业（共用）",
+          "sourceKey": "hw2",
+          "no": 26,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
       ]
     },
     {
@@ -9783,6 +10379,54 @@
       ],
       "occurrenceIds": [
         "E858A9C3-7968-4E9F-B13D-21DFF2FB6FA3"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-583D-36E79B524252",
+          "examId": "B0A82967-873E-1B4B-583D-36E795446122",
+          "taskId": "8DEEF9C2-A7A2-4640-8A27-2810B823A7FF",
+          "source": "第4次作业（共用）",
+          "sourceKey": "hw4",
+          "no": 30,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        },
+        {
+          "id": "B0A82967-873E-1B4B-183D-36A3C9DEE60E",
+          "examId": "B0A82967-873E-1B4B-183D-36A3BD16EFF2",
+          "taskId": "BC58AAC0-19FF-4CAB-862F-51D88EAA8E00",
+          "source": "第2次作业（共用）",
+          "sourceKey": "hw2",
+          "no": 23,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
       ]
     },
     {
@@ -9818,6 +10462,54 @@
       ],
       "occurrenceIds": [
         "AC8EDF3B-2416-477D-A718-FD67CA516C29"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-583D-36E79A968D26",
+          "examId": "B0A82967-873E-1B4B-583D-36E795446122",
+          "taskId": "8DEEF9C2-A7A2-4640-8A27-2810B823A7FF",
+          "source": "第4次作业（共用）",
+          "sourceKey": "hw4",
+          "no": 31,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        },
+        {
+          "id": "B0A82967-873E-1B4B-183D-36A3C853F81A",
+          "examId": "B0A82967-873E-1B4B-183D-36A3BD16EFF2",
+          "taskId": "BC58AAC0-19FF-4CAB-862F-51D88EAA8E00",
+          "source": "第2次作业（共用）",
+          "sourceKey": "hw2",
+          "no": 34,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
       ]
     },
     {
@@ -9853,6 +10545,31 @@
       ],
       "occurrenceIds": [
         "60D7CBDB-6925-41E5-996C-2A8DF1B6AB8A"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-583D-36E799D60869",
+          "examId": "B0A82967-873E-1B4B-583D-36E795446122",
+          "taskId": "8DEEF9C2-A7A2-4640-8A27-2810B823A7FF",
+          "source": "第4次作业（共用）",
+          "sourceKey": "hw4",
+          "no": 32,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
       ]
     },
     {
@@ -9962,6 +10679,31 @@
       "occurrenceIds": [
         "38D8276E-7650-4893-B229-B31413238A65",
         "F8EFACB1-2009-45A0-8B93-3B888A6B8357"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-683D-36F58C444854",
+          "examId": "B0A82967-873E-1B4B-683D-36F58949F617",
+          "taskId": "407840CA-DF82-437F-A460-874722893695",
+          "source": "第5次作业（共用）",
+          "sourceKey": "hw5",
+          "no": 14,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
       ]
     },
     {
@@ -10211,6 +10953,77 @@
       ],
       "occurrenceIds": [
         "6277BBB2-182D-4203-96F6-ECA5C037E273"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-683D-36F58DC2CC36",
+          "examId": "B0A82967-873E-1B4B-683D-36F58949F617",
+          "taskId": "407840CA-DF82-437F-A460-874722893695",
+          "source": "第5次作业（共用）",
+          "sourceKey": "hw5",
+          "no": 11,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        },
+        {
+          "id": "B0A82967-873E-1B4B-683D-36F58CC7BC52",
+          "examId": "B0A82967-873E-1B4B-683D-36F58949F617",
+          "taskId": "407840CA-DF82-437F-A460-874722893695",
+          "source": "第5次作业（共用）",
+          "sourceKey": "hw5",
+          "no": 12,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        },
+        {
+          "id": "575F80DF-F501-472C-A60D-308E93696577",
+          "examId": "E2C7F524-8ED7-4800-8D69-ED201AE9AF1F",
+          "taskId": "1F9B57D0-878C-4FEF-9A85-161A7DC6F605",
+          "source": "TR_5",
+          "sourceKey": "tr5",
+          "no": 19,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": false
+        }
       ]
     },
     {
@@ -10526,6 +11339,31 @@
       ],
       "occurrenceIds": [
         "395E1D15-D82F-447C-904B-ECE1A0136870"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-383D-36C7AD017303",
+          "examId": "B0A82967-873E-1B4B-383D-36C7A467DF94",
+          "taskId": "99EEBC06-B7D6-4FDF-A703-804C8348F238",
+          "source": "第3次作业（共用）",
+          "sourceKey": "hw3",
+          "no": 15,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
       ]
     },
     {
@@ -10561,6 +11399,31 @@
       ],
       "occurrenceIds": [
         "4EFBC3B1-F442-4BA4-AE44-29F33C211508"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-383D-36C7AFABAF21",
+          "examId": "B0A82967-873E-1B4B-383D-36C7A467DF94",
+          "taskId": "99EEBC06-B7D6-4FDF-A703-804C8348F238",
+          "source": "第3次作业（共用）",
+          "sourceKey": "hw3",
+          "no": 21,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
       ]
     },
     {
@@ -10596,6 +11459,31 @@
       ],
       "occurrenceIds": [
         "6189BC1F-930B-4BA1-A920-42F8B86ABE2D"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-383D-36C7AE0E1C73",
+          "examId": "B0A82967-873E-1B4B-383D-36C7A467DF94",
+          "taskId": "99EEBC06-B7D6-4FDF-A703-804C8348F238",
+          "source": "第3次作业（共用）",
+          "sourceKey": "hw3",
+          "no": 22,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
       ]
     },
     {
@@ -10668,6 +11556,31 @@
       ],
       "occurrenceIds": [
         "A664CCF0-A82C-4076-91F4-767E8D9BEFD6"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-383D-36C7B0A38325",
+          "examId": "B0A82967-873E-1B4B-383D-36C7A467DF94",
+          "taskId": "99EEBC06-B7D6-4FDF-A703-804C8348F238",
+          "source": "第3次作业（共用）",
+          "sourceKey": "hw3",
+          "no": 17,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
       ]
     },
     {
@@ -10703,6 +11616,31 @@
       ],
       "occurrenceIds": [
         "84040DEB-E10C-420E-B0A6-9B488EDA344A"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-383D-36C7ABE3E625",
+          "examId": "B0A82967-873E-1B4B-383D-36C7A467DF94",
+          "taskId": "99EEBC06-B7D6-4FDF-A703-804C8348F238",
+          "source": "第3次作业（共用）",
+          "sourceKey": "hw3",
+          "no": 16,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
       ]
     },
     {
@@ -11641,7 +12579,7 @@
         "错误"
       ],
       "explanation": "私有LTE/5G可根据应用交付的优先级定制网络，通过QoS将安全数据赋予最高优先级。",
-      "stemKey": "私有lte/5g网络无法针对不同工业应用定制网络优先级",
+      "stemKey": "私有lte5g网络无法针对不同工业应用定制网络优先级",
       "occurrences": 1,
       "occurrenceNos": [
         76
@@ -12341,7 +13279,7 @@
         "错误"
       ],
       "explanation": "OPC UA在客户端/服务器模式之外提出了发布/订阅模式，支持一对多和多对多通信。",
-      "stemKey": "opcua只支持传统的客户端/服务器通信模式",
+      "stemKey": "opcua只支持传统的客户端服务器通信模式",
       "occurrences": 1,
       "occurrenceNos": [
         96
@@ -12691,7 +13629,7 @@
         "正确"
       ],
       "explanation": "Handle系统编码由斜线“/”分开的两部分组成：Handle Naming Authority和Handle Local Name。",
-      "stemKey": "handle编码由机构命名和本地命名两部分组成中间用斜线/分隔",
+      "stemKey": "handle编码由机构命名和本地命名两部分组成中间用斜线分隔",
       "occurrences": 1,
       "occurrenceNos": [
         107
@@ -15708,6 +16646,2267 @@
       ],
       "occurrenceIds": [
         "27608927-D3AA-4AFA-A682-74990CC89F56"
+      ]
+    },
+    {
+      "id": "C9FBA8A6-04CA-4934-8582-0B7DBF81AE41",
+      "source": "模块三作业1（客观题）",
+      "sourceKey": "m3",
+      "examId": "14EFF940-B72C-43D2-B0B6-7D0B727D62F1",
+      "taskId": "DA595269-6B08-437B-9648-FBA7440FA0A2",
+      "no": 3,
+      "platformNo": 3,
+      "type": "单选题",
+      "score": 4,
+      "stem": "工业互联网的基础技术，包括（ ）、网络通信技术、云计算技术、工业控制技术、工业大数据技术、建模仿真技术以及信息安全技术。",
+      "options": [
+        {
+          "key": "A",
+          "text": "脑机接口技术"
+        },
+        {
+          "key": "B",
+          "text": "虚拟现实技术"
+        },
+        {
+          "key": "C",
+          "text": "局域网技术"
+        },
+        {
+          "key": "D",
+          "text": "物联网技术"
+        }
+      ],
+      "answer": "D",
+      "answerTexts": [
+        "物联网技术"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "工业互联网的基础技术包括网络通信技术云计算技术工业控制技术工业大数据技术建模仿真技术以及信息安全技术",
+      "occurrences": 1,
+      "occurrenceNos": [
+        3
+      ],
+      "occurrenceIds": [
+        "C9FBA8A6-04CA-4934-8582-0B7DBF81AE41"
+      ]
+    },
+    {
+      "id": "8CF7636D-8D8E-43FF-92AF-6C871E65EF85",
+      "source": "模块三作业1（客观题）",
+      "sourceKey": "m3",
+      "examId": "14EFF940-B72C-43D2-B0B6-7D0B727D62F1",
+      "taskId": "DA595269-6B08-437B-9648-FBA7440FA0A2",
+      "no": 4,
+      "platformNo": 4,
+      "type": "单选题",
+      "score": 4,
+      "stem": "（ ）将成为工业互联网获得真正意义上企业应用价值的制胜关键，也是“两化深度融合”“互联网＋”“工业互联网”等国家战略在企业落地和产业转型升级中的落脚点。",
+      "options": [
+        {
+          "key": "A",
+          "text": "工业大数据"
+        },
+        {
+          "key": "B",
+          "text": "智能化"
+        },
+        {
+          "key": "C",
+          "text": "互联网化"
+        },
+        {
+          "key": "D",
+          "text": "智慧制造"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "工业大数据"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "将成为工业互联网获得真正意义上企业应用价值的制胜关键也是两化深度融合互联网+工业互联网等国家战略在企业落地和产业转型升级中的落脚点",
+      "occurrences": 3,
+      "occurrenceNos": [
+        4,
+        9,
+        14
+      ],
+      "occurrenceIds": [
+        "8CF7636D-8D8E-43FF-92AF-6C871E65EF85",
+        "B0A82967-873E-1B4B-583D-36E7970A62C1",
+        "CA1AC72D-C8DC-4194-8595-C169B48D84D8"
+      ]
+    },
+    {
+      "id": "21809137-0638-43CB-829A-05F78C4C91D9",
+      "source": "模块三作业1（客观题）",
+      "sourceKey": "m3",
+      "examId": "14EFF940-B72C-43D2-B0B6-7D0B727D62F1",
+      "taskId": "DA595269-6B08-437B-9648-FBA7440FA0A2",
+      "no": 7,
+      "platformNo": 7,
+      "type": "单选题",
+      "score": 4,
+      "stem": "2006年，（ ）首次正式提出了“云计算”概念。",
+      "options": [
+        {
+          "key": "A",
+          "text": "谷歌"
+        },
+        {
+          "key": "B",
+          "text": "百度"
+        },
+        {
+          "key": "C",
+          "text": "IBM"
+        },
+        {
+          "key": "D",
+          "text": "微软"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "谷歌"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "2006年首次正式提出了云计算概念",
+      "occurrences": 3,
+      "occurrenceNos": [
+        3,
+        7,
+        8
+      ],
+      "occurrenceIds": [
+        "21809137-0638-43CB-829A-05F78C4C91D9",
+        "50AFB1B0-4CBD-4FF9-B460-20EB451306A4",
+        "B0A82967-873E-1B4B-583D-36E797D88631"
+      ]
+    },
+    {
+      "id": "F30274C3-AC3D-450A-BDCC-F0DED4A131BD",
+      "source": "模块三作业1（客观题）",
+      "sourceKey": "m3",
+      "examId": "14EFF940-B72C-43D2-B0B6-7D0B727D62F1",
+      "taskId": "DA595269-6B08-437B-9648-FBA7440FA0A2",
+      "no": 9,
+      "platformNo": 9,
+      "type": "单选题",
+      "score": 3,
+      "stem": "计算机辅助设计的缩写是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "CAM"
+        },
+        {
+          "key": "B",
+          "text": "CAD"
+        },
+        {
+          "key": "C",
+          "text": "CAE"
+        },
+        {
+          "key": "D",
+          "text": "CAX"
+        }
+      ],
+      "answer": "B",
+      "answerTexts": [
+        "CAD"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "计算机辅助设计的缩写是",
+      "occurrences": 3,
+      "occurrenceNos": [
+        2,
+        9,
+        17
+      ],
+      "occurrenceIds": [
+        "742C6B1C-1D57-428F-9316-19E8ECC03E03",
+        "B0A82967-873E-1B4B-583D-36E7969BDCBA",
+        "F30274C3-AC3D-450A-BDCC-F0DED4A131BD"
+      ]
+    },
+    {
+      "id": "8E254D4D-C03D-4780-B145-00AEF4F81889",
+      "source": "模块三作业1（客观题）",
+      "sourceKey": "m3",
+      "examId": "14EFF940-B72C-43D2-B0B6-7D0B727D62F1",
+      "taskId": "DA595269-6B08-437B-9648-FBA7440FA0A2",
+      "no": 10,
+      "platformNo": 10,
+      "type": "单选题",
+      "score": 4,
+      "stem": "智能控制感知技术中，DCS是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "分散式网络结构的工业过程控制系统"
+        },
+        {
+          "key": "B",
+          "text": "数据传输系统"
+        },
+        {
+          "key": "C",
+          "text": "资料控制站"
+        },
+        {
+          "key": "D",
+          "text": "设计检验规范"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "分散式网络结构的工业过程控制系统"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "智能控制感知技术中dcs是",
+      "occurrences": 1,
+      "occurrenceNos": [
+        10
+      ],
+      "occurrenceIds": [
+        "8E254D4D-C03D-4780-B145-00AEF4F81889"
+      ]
+    },
+    {
+      "id": "00C1F8D9-B7E3-4D72-883C-3DD3A3E284FA",
+      "source": "模块三作业1（客观题）",
+      "sourceKey": "m3",
+      "examId": "14EFF940-B72C-43D2-B0B6-7D0B727D62F1",
+      "taskId": "DA595269-6B08-437B-9648-FBA7440FA0A2",
+      "no": 11,
+      "platformNo": 11,
+      "type": "单选题",
+      "score": 4,
+      "stem": "从企业生产经营的角度看，工业大数据按照不同环节、不同用途可分为三类：第一类是经营性数据，第二类是生产性数据，第三类是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "静态数据"
+        },
+        {
+          "key": "B",
+          "text": "动态数据"
+        },
+        {
+          "key": "C",
+          "text": "实时数据"
+        },
+        {
+          "key": "D",
+          "text": "环境类数据"
+        }
+      ],
+      "answer": "D",
+      "answerTexts": [
+        "环境类数据"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "从企业生产经营的角度看工业大数据按照不同环节不同用途可分为三类第一类是经营性数据第二类是生产性数据第三类是",
+      "occurrences": 3,
+      "occurrenceNos": [
+        10,
+        11
+      ],
+      "occurrenceIds": [
+        "00C1F8D9-B7E3-4D72-883C-3DD3A3E284FA",
+        "03CAF086-BE27-462D-9D57-61FAE8DFA2F9",
+        "B0A82967-873E-1B4B-583D-36E797AF29EF"
+      ]
+    },
+    {
+      "id": "E65C7AA1-21D6-4ED7-8012-95AADE61B0C0",
+      "source": "模块三作业1（客观题）",
+      "sourceKey": "m3",
+      "examId": "14EFF940-B72C-43D2-B0B6-7D0B727D62F1",
+      "taskId": "DA595269-6B08-437B-9648-FBA7440FA0A2",
+      "no": 13,
+      "platformNo": 13,
+      "type": "单选题",
+      "score": 4,
+      "stem": "数字孪生技术是（ ）技术与物联网、大数据、人工智能等新一代信息技术的结合应用和创新发展。",
+      "options": [
+        {
+          "key": "A",
+          "text": "建模仿真"
+        },
+        {
+          "key": "B",
+          "text": "数学建模"
+        },
+        {
+          "key": "C",
+          "text": "机器学习"
+        },
+        {
+          "key": "D",
+          "text": "人工智能"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "建模仿真"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "数字孪生技术是技术与物联网大数据人工智能等新一代信息技术的结合应用和创新发展",
+      "occurrences": 1,
+      "occurrenceNos": [
+        13
+      ],
+      "occurrenceIds": [
+        "E65C7AA1-21D6-4ED7-8012-95AADE61B0C0"
+      ]
+    },
+    {
+      "id": "964A0BD5-963A-4FE3-971E-B83FB0E30EF8",
+      "source": "模块三作业1（客观题）",
+      "sourceKey": "m3",
+      "examId": "14EFF940-B72C-43D2-B0B6-7D0B727D62F1",
+      "taskId": "DA595269-6B08-437B-9648-FBA7440FA0A2",
+      "no": 15,
+      "platformNo": 15,
+      "type": "单选题",
+      "score": 4,
+      "stem": "虚拟化云服务运行技术主要解决云计算服务在应用运行中的高效性、可靠性问题。（ ）是目前实现云服务高效化的主流技术手段",
+      "options": [
+        {
+          "key": "A",
+          "text": "HDFS"
+        },
+        {
+          "key": "B",
+          "text": "MapReduce"
+        },
+        {
+          "key": "C",
+          "text": "HBase"
+        },
+        {
+          "key": "D",
+          "text": "Spark"
+        }
+      ],
+      "answer": "B",
+      "answerTexts": [
+        "MapReduce"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "虚拟化云服务运行技术主要解决云计算服务在应用运行中的高效性可靠性问题是目前实现云服务高效化的主流技术手段",
+      "occurrences": 5,
+      "occurrenceNos": [
+        1,
+        3,
+        7,
+        15,
+        20
+      ],
+      "occurrenceIds": [
+        "16D4EF24-5FE3-4F17-AB5F-92531D3B4F73",
+        "4D005AA5-B6EB-4B5A-8745-4BAA7062F24E",
+        "964A0BD5-963A-4FE3-971E-B83FB0E30EF8",
+        "B0A82967-873E-1B4B-583D-36E79593F14E",
+        "B0A82967-873E-1B4B-583D-36E798EE0437"
+      ]
+    },
+    {
+      "id": "A9B821A2-D05F-433E-96B4-80315C80F7B4",
+      "source": "模块三作业1（客观题）",
+      "sourceKey": "m3",
+      "examId": "14EFF940-B72C-43D2-B0B6-7D0B727D62F1",
+      "taskId": "DA595269-6B08-437B-9648-FBA7440FA0A2",
+      "no": 16,
+      "platformNo": 16,
+      "type": "单选题",
+      "score": 3,
+      "stem": "工业互联网背景下的信息安全，包括终端安全、网络安全、平台安全、数据安全、控制安全等诸多方面，采用的安全技术更加复杂，以下哪项不是信息安全技术。",
+      "options": [
+        {
+          "key": "A",
+          "text": "信息与数据防护技术"
+        },
+        {
+          "key": "B",
+          "text": "信息与数据加密技术"
+        },
+        {
+          "key": "C",
+          "text": "网络隔离技术"
+        },
+        {
+          "key": "D",
+          "text": "区块链技术"
+        }
+      ],
+      "answer": "D",
+      "answerTexts": [
+        "区块链技术"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "工业互联网背景下的信息安全包括终端安全网络安全平台安全数据安全控制安全等诸多方面采用的安全技术更加复杂以下哪项不是信息安全技术",
+      "occurrences": 5,
+      "occurrenceNos": [
+        2,
+        5,
+        16,
+        17,
+        19
+      ],
+      "occurrenceIds": [
+        "52282FFB-EC5C-4A16-9D7A-D3B70759182D",
+        "A9B821A2-D05F-433E-96B4-80315C80F7B4",
+        "B0A82967-873E-1B4B-583D-36E795D789BF",
+        "B0A82967-873E-1B4B-583D-36E7991EFE08",
+        "F7A364EB-B10C-408C-9C17-2F043E68854A"
+      ]
+    },
+    {
+      "id": "C62B21D8-498B-4DCF-BAE2-ECEEF8C75C52",
+      "source": "模块五作业1（客观题）",
+      "sourceKey": "m5",
+      "examId": "8A42EFEC-90D1-4714-98CA-86838417129A",
+      "taskId": "7B44872C-CFE5-4432-A26D-573359FE9CB7",
+      "no": 7,
+      "platformNo": 7,
+      "type": "判断题",
+      "score": 9,
+      "stem": "MBSE强调以系统模型为中心，MBSE并不是要抛弃各专业学科原来所使用的模型，而是要用统-的系统建模语言来沟通各专业学科、专业工程。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "正确"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "mbse强调以系统模型为中心mbse并不是要抛弃各专业学科原来所使用的模型而是要用统的系统建模语言来沟通各专业学科专业工程",
+      "occurrences": 1,
+      "occurrenceNos": [
+        7
+      ],
+      "occurrenceIds": [
+        "C62B21D8-498B-4DCF-BAE2-ECEEF8C75C52"
+      ]
+    },
+    {
+      "id": "F19D3FCE-4032-40E6-AC56-0B9EF5E833AC",
+      "source": "模块五作业1（客观题）",
+      "sourceKey": "m5",
+      "examId": "8A42EFEC-90D1-4714-98CA-86838417129A",
+      "taskId": "7B44872C-CFE5-4432-A26D-573359FE9CB7",
+      "no": 11,
+      "platformNo": 11,
+      "type": "判断题",
+      "score": 9,
+      "stem": "生产制造类工业软件以MCGS为核心，覆盖了生产现场数据采集、监控等应用，包括APS、DCSIFCS、SCADA等。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "answerTexts": [
+        "错误"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "生产制造类工业软件以mcgs为核心覆盖了生产现场数据采集监控等应用包括apsdcsifcsscada等",
+      "occurrences": 1,
+      "occurrenceNos": [
+        11
+      ],
+      "occurrenceIds": [
+        "F19D3FCE-4032-40E6-AC56-0B9EF5E833AC"
+      ]
+    },
+    {
+      "id": "630D38B0-4B1C-4845-853A-B60930402ADC",
+      "source": "模块六作业1（客观题）",
+      "sourceKey": "m6",
+      "examId": "39AA654F-BC6B-4B21-B09F-163890834525",
+      "taskId": "E69736FC-5EBB-4CCC-8541-2E65F2FCA57A",
+      "no": 2,
+      "platformNo": 2,
+      "type": "单选题",
+      "score": 5,
+      "stem": "条码技术可以大量、快速采集信息，从而满足物流管理系统中对大量化和高速化信息采集的要求，是实现POS( Point of Sale，营销终端)系统、（ ）、电子商务和供应链管理的重要基础。",
+      "options": [
+        {
+          "key": "A",
+          "text": "网络媒体"
+        },
+        {
+          "key": "B",
+          "text": "电子数据交换"
+        },
+        {
+          "key": "C",
+          "text": "积分营销"
+        },
+        {
+          "key": "D",
+          "text": "电子邮件营销"
+        }
+      ],
+      "answer": "B",
+      "answerTexts": [
+        "电子数据交换"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "条码技术可以大量快速采集信息从而满足物流管理系统中对大量化和高速化信息采集的要求是实现pospointofsale营销终端系统电子商务和供应链管理的重要基础",
+      "occurrences": 3,
+      "occurrenceNos": [
+        2,
+        11,
+        13
+      ],
+      "occurrenceIds": [
+        "630D38B0-4B1C-4845-853A-B60930402ADC",
+        "6470743E-FA3D-47EC-9099-8AAAEB93462C",
+        "B0A82967-873E-1B4B-383D-36C7AACFD1F2"
+      ]
+    },
+    {
+      "id": "58DE60C9-9836-4AE0-98C2-811496138F69",
+      "source": "TR_2",
+      "sourceKey": "tr2",
+      "examId": "96D94364-BA4E-4C8C-859D-25A45952828C",
+      "taskId": "A95CA858-E3D4-4B8E-AD77-F9FF016150E6",
+      "no": 1,
+      "platformNo": 1,
+      "type": "单选题",
+      "score": 2.5,
+      "stem": "“工业互联网”这一概念最早是由（）提出的。",
+      "options": [
+        {
+          "key": "A",
+          "text": "通用电气"
+        },
+        {
+          "key": "B",
+          "text": "西门子"
+        },
+        {
+          "key": "C",
+          "text": "博世"
+        },
+        {
+          "key": "D",
+          "text": "蒂森克虏伯"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "通用电气"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "工业互联网这一概念最早是由提出的",
+      "occurrences": 3,
+      "occurrenceNos": [
+        1,
+        10,
+        14
+      ],
+      "occurrenceIds": [
+        "58DE60C9-9836-4AE0-98C2-811496138F69",
+        "B0A82967-873E-1B4B-183D-36A3C15E6D7C",
+        "E6658E42-F3EB-430A-BB3D-9F8B144AC916"
+      ]
+    },
+    {
+      "id": "1CD959C2-E1FF-420D-B436-3F840F468E99",
+      "source": "TR_2",
+      "sourceKey": "tr2",
+      "examId": "96D94364-BA4E-4C8C-859D-25A45952828C",
+      "taskId": "A95CA858-E3D4-4B8E-AD77-F9FF016150E6",
+      "no": 7,
+      "platformNo": 7,
+      "type": "单选题",
+      "score": 2.5,
+      "stem": "“互联网+”将是推动中国制造业新一轮快速发展的最大催化剂和引擎，而突破口就是智能制造。（）规划明确了中国制造未来发力的十大关键领域，包括新一代通信技术、高档数控机床和机器人等。",
+      "options": [
+        {
+          "key": "A",
+          "text": "《中国制造2025》"
+        },
+        {
+          "key": "B",
+          "text": "《工业互联网白皮书（2021年）》"
+        },
+        {
+          "key": "C",
+          "text": "《工业互联网综合标准化体系建设指南》"
+        },
+        {
+          "key": "D",
+          "text": "《工业互联网平台标准体系框架》"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "《中国制造2025》"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "互联网+将是推动中国制造业新一轮快速发展的最大催化剂和引擎而突破口就是智能制造规划明确了中国制造未来发力的十大关键领域包括新一代通信技术高档数控机床和机器人等",
+      "occurrences": 4,
+      "occurrenceNos": [
+        7,
+        10,
+        12,
+        15
+      ],
+      "occurrenceIds": [
+        "0164A0F5-A27F-4264-A4D9-59B419E9E75A",
+        "0C2BCB7F-25F2-4CEC-B0CB-E5444B93B492",
+        "1CD959C2-E1FF-420D-B436-3F840F468E99",
+        "B0A82967-873E-1B4B-183D-36A3BE493817"
+      ]
+    },
+    {
+      "id": "CF6FA78D-4DD0-4B1A-B0EA-148034293A55",
+      "source": "TR_2",
+      "sourceKey": "tr2",
+      "examId": "96D94364-BA4E-4C8C-859D-25A45952828C",
+      "taskId": "A95CA858-E3D4-4B8E-AD77-F9FF016150E6",
+      "no": 16,
+      "platformNo": 16,
+      "type": "单选题",
+      "score": 2.5,
+      "stem": "工业3.0的起点是1969年第一个可编程逻辑控制器（）的使用。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Modicon084"
+        },
+        {
+          "key": "B",
+          "text": "IBM5150"
+        },
+        {
+          "key": "C",
+          "text": "ARPANET"
+        },
+        {
+          "key": "D",
+          "text": "Predix"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "Modicon084"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "工业30的起点是1969年第一个可编程逻辑控制器的使用",
+      "occurrences": 5,
+      "occurrenceNos": [
+        1,
+        5,
+        6,
+        8,
+        16
+      ],
+      "occurrenceIds": [
+        "48B9467E-E1CB-4CA5-B5B1-89E5EA5FF405",
+        "A1082FFF-50D2-40FD-A274-A2F9774C5F2F",
+        "B0A82967-873E-1B4B-183D-36A3C0DE4366",
+        "CF6FA78D-4DD0-4B1A-B0EA-148034293A55",
+        "FC613D80-380D-4448-951B-C33F62F0E662"
+      ]
+    },
+    {
+      "id": "A9BD5319-863E-44DA-A0E9-D75357DBDAF1",
+      "source": "TR_2",
+      "sourceKey": "tr2",
+      "examId": "96D94364-BA4E-4C8C-859D-25A45952828C",
+      "taskId": "A95CA858-E3D4-4B8E-AD77-F9FF016150E6",
+      "no": 17,
+      "platformNo": 17,
+      "type": "单选题",
+      "score": 2.5,
+      "stem": "工业互联网标准体系包括基础共性、总统、( )三大类标准。",
+      "options": [
+        {
+          "key": "A",
+          "text": "安全"
+        },
+        {
+          "key": "B",
+          "text": "产业"
+        },
+        {
+          "key": "C",
+          "text": "运营"
+        },
+        {
+          "key": "D",
+          "text": "智慧"
+        }
+      ],
+      "answer": "B",
+      "answerTexts": [
+        "产业"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "工业互联网标准体系包括基础共性总统三大类标准",
+      "occurrences": 2,
+      "occurrenceNos": [
+        8,
+        17
+      ],
+      "occurrenceIds": [
+        "A9BD5319-863E-44DA-A0E9-D75357DBDAF1",
+        "B0A82967-873E-1B4B-183D-36A3C2698142"
+      ]
+    },
+    {
+      "id": "497A40EE-7F02-48B4-8F2E-E2473AB58347",
+      "source": "TR_2",
+      "sourceKey": "tr2",
+      "examId": "96D94364-BA4E-4C8C-859D-25A45952828C",
+      "taskId": "A95CA858-E3D4-4B8E-AD77-F9FF016150E6",
+      "no": 21,
+      "platformNo": 21,
+      "type": "判断题",
+      "score": 2.5,
+      "stem": "工业互联网平台主要包括六个方向的关键技术，分别是数据采集技术、IaaS技术、平台使能技术、数据管理技术、工业微服务技术以及工业互联网安全技术。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "answerTexts": [
+        "错误"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "工业互联网平台主要包括六个方向的关键技术分别是数据采集技术iaas技术平台使能技术数据管理技术工业微服务技术以及工业互联网安全技术",
+      "occurrences": 2,
+      "occurrenceNos": [
+        21,
+        36
+      ],
+      "occurrenceIds": [
+        "497A40EE-7F02-48B4-8F2E-E2473AB58347",
+        "B0A82967-873E-1B4B-183D-36A3CD8CA8BA"
+      ]
+    },
+    {
+      "id": "C80BF3C5-033E-445A-A542-4A18B6AB0C0C",
+      "source": "TR_2",
+      "sourceKey": "tr2",
+      "examId": "96D94364-BA4E-4C8C-859D-25A45952828C",
+      "taskId": "A95CA858-E3D4-4B8E-AD77-F9FF016150E6",
+      "no": 30,
+      "platformNo": 30,
+      "type": "判断题",
+      "score": 2.5,
+      "stem": "工业互联网相关的产业体系正在形成，既为生产系统智能化发展提供了新思维和新引擎，也推动了商业系统的智能化发展。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "正确"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "工业互联网相关的产业体系正在形成既为生产系统智能化发展提供了新思维和新引擎也推动了商业系统的智能化发展",
+      "occurrences": 2,
+      "occurrenceNos": [
+        21,
+        30
+      ],
+      "occurrenceIds": [
+        "B0A82967-873E-1B4B-183D-36A3CE0022ED",
+        "C80BF3C5-033E-445A-A542-4A18B6AB0C0C"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-183D-36A3CE0022ED",
+          "examId": "B0A82967-873E-1B4B-183D-36A3BD16EFF2",
+          "taskId": "BC58AAC0-19FF-4CAB-862F-51D88EAA8E00",
+          "source": "第2次作业（共用）",
+          "sourceKey": "hw2",
+          "no": 21,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
+      ]
+    },
+    {
+      "id": "A117D3E6-BD30-43BD-B8C4-A996014DBB29",
+      "source": "TR_2",
+      "sourceKey": "tr2",
+      "examId": "96D94364-BA4E-4C8C-859D-25A45952828C",
+      "taskId": "A95CA858-E3D4-4B8E-AD77-F9FF016150E6",
+      "no": 31,
+      "platformNo": 31,
+      "type": "判断题",
+      "score": 2.5,
+      "stem": "工业领域的安全通常包括信息安全（Security）、功能安全（Functional Safety）和物理安全（Physical Safety）三大类。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "正确"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "工业领域的安全通常包括信息安全security功能安全functionalsafety和物理安全physicalsafety三大类",
+      "occurrences": 2,
+      "occurrenceNos": [
+        30,
+        31
+      ],
+      "occurrenceIds": [
+        "A117D3E6-BD30-43BD-B8C4-A996014DBB29",
+        "B0A82967-873E-1B4B-183D-36A3CEA40D84"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-183D-36A3CEA40D84",
+          "examId": "B0A82967-873E-1B4B-183D-36A3BD16EFF2",
+          "taskId": "BC58AAC0-19FF-4CAB-862F-51D88EAA8E00",
+          "source": "第2次作业（共用）",
+          "sourceKey": "hw2",
+          "no": 30,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
+      ]
+    },
+    {
+      "id": "67C7689B-6FA7-4477-884E-97E220157E03",
+      "source": "TR_3",
+      "sourceKey": "tr3",
+      "examId": "E097397B-F1D9-4909-8B29-28878CFE5D08",
+      "taskId": "9C61CA14-8D4B-4601-BA78-4A86BD20A6FB",
+      "no": 2,
+      "platformNo": 2,
+      "type": "单选题",
+      "score": 4,
+      "stem": "国家针对工业互联网初步已经实现的布局目标为：有体系、（ ）、有应用。",
+      "options": [
+        {
+          "key": "A",
+          "text": "有流量"
+        },
+        {
+          "key": "B",
+          "text": "覆盖全国"
+        },
+        {
+          "key": "C",
+          "text": "速度快"
+        },
+        {
+          "key": "D",
+          "text": "注册量大"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "有流量"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "国家针对工业互联网初步已经实现的布局目标为有体系有应用",
+      "occurrences": 2,
+      "occurrenceNos": [
+        2,
+        8
+      ],
+      "occurrenceIds": [
+        "67C7689B-6FA7-4477-884E-97E220157E03",
+        "B0A82967-873E-1B4B-383D-36C7A88FAF1F"
+      ]
+    },
+    {
+      "id": "B92C2ED5-7CF3-45A6-BB04-D379F16E83D6",
+      "source": "TR_3",
+      "sourceKey": "tr3",
+      "examId": "E097397B-F1D9-4909-8B29-28878CFE5D08",
+      "taskId": "9C61CA14-8D4B-4601-BA78-4A86BD20A6FB",
+      "no": 3,
+      "platformNo": 3,
+      "type": "单选题",
+      "score": 4,
+      "stem": "工业互联网主要通过五大技术来支持实现智能制造，包括工业软件技术、工业网络技术、工业平台技术、（ ）、工业智能技术。",
+      "options": [
+        {
+          "key": "A",
+          "text": "工业安全技术"
+        },
+        {
+          "key": "B",
+          "text": "工业转换技术"
+        },
+        {
+          "key": "C",
+          "text": "工业采集技术"
+        },
+        {
+          "key": "D",
+          "text": "工业拓展技术"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "工业安全技术"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "工业互联网主要通过五大技术来支持实现智能制造包括工业软件技术工业网络技术工业平台技术工业智能技术",
+      "occurrences": 1,
+      "occurrenceNos": [
+        3
+      ],
+      "occurrenceIds": [
+        "B92C2ED5-7CF3-45A6-BB04-D379F16E83D6"
+      ]
+    },
+    {
+      "id": "61508AB8-02ED-4175-AAD5-5EBC6EF2B5FE",
+      "source": "TR_3",
+      "sourceKey": "tr3",
+      "examId": "E097397B-F1D9-4909-8B29-28878CFE5D08",
+      "taskId": "9C61CA14-8D4B-4601-BA78-4A86BD20A6FB",
+      "no": 5,
+      "platformNo": 5,
+      "type": "单选题",
+      "score": 4,
+      "stem": "工业软件主要包括研发设计、生产管理、（ ）三大类。",
+      "options": [
+        {
+          "key": "A",
+          "text": "经营管理"
+        },
+        {
+          "key": "B",
+          "text": "协调控制"
+        },
+        {
+          "key": "C",
+          "text": "经济生产"
+        },
+        {
+          "key": "D",
+          "text": "资源规划"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "经营管理"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "工业软件主要包括研发设计生产管理三大类",
+      "occurrences": 2,
+      "occurrenceNos": [
+        5
+      ],
+      "occurrenceIds": [
+        "61508AB8-02ED-4175-AAD5-5EBC6EF2B5FE",
+        "B0A82967-873E-1B4B-383D-36C7A65A5E18"
+      ]
+    },
+    {
+      "id": "DD98FA40-DEDE-446A-9993-8F2C86A5D811",
+      "source": "TR_3",
+      "sourceKey": "tr3",
+      "examId": "E097397B-F1D9-4909-8B29-28878CFE5D08",
+      "taskId": "9C61CA14-8D4B-4601-BA78-4A86BD20A6FB",
+      "no": 15,
+      "platformNo": 15,
+      "type": "判断题",
+      "score": 6,
+      "stem": "计算器技术的诞生比光学符号识别OCR更早",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "answerTexts": [
+        "错误"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "计算器技术的诞生比光学符号识别ocr更早",
+      "occurrences": 2,
+      "occurrenceNos": [
+        14,
+        15
+      ],
+      "occurrenceIds": [
+        "B0A82967-873E-1B4B-383D-36C7AF1713A6",
+        "DD98FA40-DEDE-446A-9993-8F2C86A5D811"
+      ]
+    },
+    {
+      "id": "3F4F69D0-FEB8-4A4A-8DFE-42A85386BF34",
+      "source": "TR_4",
+      "sourceKey": "tr4",
+      "examId": "458FB266-1D9A-4E17-A224-78A418FCC32B",
+      "taskId": "CC861011-03C3-47B2-A3F6-ECE9884A12D4",
+      "no": 1,
+      "platformNo": 1,
+      "type": "单选题",
+      "score": 3,
+      "stem": "在各类应用需求的牵引及有关学科技术的推动下，现代建模仿真技术已经形成专业技术体系，包括建模技术、建模仿真支撑技术、()等。",
+      "options": [
+        {
+          "key": "A",
+          "text": "虚拟样机建模仿真"
+        },
+        {
+          "key": "B",
+          "text": "数字孪生建模仿真"
+        },
+        {
+          "key": "C",
+          "text": "工程建模仿真"
+        },
+        {
+          "key": "D",
+          "text": "仿真应用技术"
+        }
+      ],
+      "answer": "D",
+      "answerTexts": [
+        "仿真应用技术"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "在各类应用需求的牵引及有关学科技术的推动下现代建模仿真技术已经形成专业技术体系包括建模技术建模仿真支撑技术等",
+      "occurrences": 4,
+      "occurrenceNos": [
+        1,
+        4,
+        14,
+        23
+      ],
+      "occurrenceIds": [
+        "3F4F69D0-FEB8-4A4A-8DFE-42A85386BF34",
+        "A1E68D71-7541-441E-A4DE-15BB1BB675FB",
+        "B0A82967-873E-1B4B-583D-36E796DAAA51",
+        "B0A82967-873E-1B4B-583D-36E7986A0B2F"
+      ]
+    },
+    {
+      "id": "6F26B269-639E-4469-8FBA-31F9225E06ED",
+      "source": "TR_4",
+      "sourceKey": "tr4",
+      "examId": "458FB266-1D9A-4E17-A224-78A418FCC32B",
+      "taskId": "CC861011-03C3-47B2-A3F6-ECE9884A12D4",
+      "no": 8,
+      "platformNo": 8,
+      "type": "单选题",
+      "score": 3,
+      "stem": "以下哪项不是NIST标准《零信任架构》白皮书中列举的技术方案。()",
+      "options": [
+        {
+          "key": "A",
+          "text": "A. 软件定义边界"
+        },
+        {
+          "key": "B",
+          "text": "B. 令牌环"
+        },
+        {
+          "key": "C",
+          "text": "C. 增强的身份管理"
+        },
+        {
+          "key": "D",
+          "text": "D. 微隔离技术"
+        }
+      ],
+      "answer": "B",
+      "answerTexts": [
+        "B. 令牌环"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "以下哪项不是nist标准零信任架构白皮书中列举的技术方案",
+      "occurrences": 2,
+      "occurrenceNos": [
+        8,
+        21
+      ],
+      "occurrenceIds": [
+        "6F26B269-639E-4469-8FBA-31F9225E06ED",
+        "B0A82967-873E-1B4B-583D-36E797598338"
+      ]
+    },
+    {
+      "id": "3FC3D59E-9D0E-4D43-8BCC-0080E96D06AD",
+      "source": "TR_4",
+      "sourceKey": "tr4",
+      "examId": "458FB266-1D9A-4E17-A224-78A418FCC32B",
+      "taskId": "CC861011-03C3-47B2-A3F6-ECE9884A12D4",
+      "no": 11,
+      "platformNo": 11,
+      "type": "单选题",
+      "score": 3,
+      "stem": "()技术是数字孪生技术的基础，数字孪生技术是()技术与物联网、大数据、人工智能等新一代信息技术的结合应用和创新发展。",
+      "options": [
+        {
+          "key": "A",
+          "text": "建模仿真"
+        },
+        {
+          "key": "B",
+          "text": "数学建模"
+        },
+        {
+          "key": "C",
+          "text": "机器学习"
+        },
+        {
+          "key": "D",
+          "text": "人工智能"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "建模仿真"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "技术是数字孪生技术的基础数字孪生技术是技术与物联网大数据人工智能等新一代信息技术的结合应用和创新发展",
+      "occurrences": 2,
+      "occurrenceNos": [
+        10,
+        11
+      ],
+      "occurrenceIds": [
+        "3FC3D59E-9D0E-4D43-8BCC-0080E96D06AD",
+        "B0A82967-873E-1B4B-583D-36E79986E2B7"
+      ]
+    },
+    {
+      "id": "EE753E99-AF67-4FC5-B895-3187E69A1FEB",
+      "source": "TR_4",
+      "sourceKey": "tr4",
+      "examId": "458FB266-1D9A-4E17-A224-78A418FCC32B",
+      "taskId": "CC861011-03C3-47B2-A3F6-ECE9884A12D4",
+      "no": 16,
+      "platformNo": 16,
+      "type": "单选题",
+      "score": 3,
+      "stem": "以下哪项是非对称性加密算法。()",
+      "options": [
+        {
+          "key": "A",
+          "text": "A.RSA算法"
+        },
+        {
+          "key": "B",
+          "text": "B. DES加密算法"
+        },
+        {
+          "key": "C",
+          "text": "C. IDEA加密算法"
+        },
+        {
+          "key": "D",
+          "text": "D. LOKI算法"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "A.RSA算法"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "以下哪项是非对称性加密算法",
+      "occurrences": 2,
+      "occurrenceNos": [
+        16,
+        19
+      ],
+      "occurrenceIds": [
+        "B0A82967-873E-1B4B-583D-36E7989266E4",
+        "EE753E99-AF67-4FC5-B895-3187E69A1FEB"
+      ]
+    },
+    {
+      "id": "32F467AC-4E0F-48D0-B5E9-9E944B94A654",
+      "source": "TR_5",
+      "sourceKey": "tr5",
+      "examId": "E2C7F524-8ED7-4800-8D69-ED201AE9AF1F",
+      "taskId": "1F9B57D0-878C-4FEF-9A85-161A7DC6F605",
+      "no": 14,
+      "platformNo": 14,
+      "type": "判断题",
+      "score": 5,
+      "stem": "从一开始，工业网络技术就是一门跨学科技术和集成技术。其发展趋势为继续与边缘计算、区块链和新代人工智能等新兴科学技术相融合，以不断改善工业互联网的技术体系。 ()",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "正确"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "从一开始工业网络技术就是一门跨学科技术和集成技术其发展趋势为继续与边缘计算区块链和新代人工智能等新兴科学技术相融合以不断改善工业互联网的技术体系",
+      "occurrences": 4,
+      "occurrenceNos": [
+        12,
+        14,
+        15,
+        17
+      ],
+      "occurrenceIds": [
+        "32F467AC-4E0F-48D0-B5E9-9E944B94A654",
+        "3B38265D-3FA4-4218-A81C-5682C39A34A4",
+        "B0A82967-873E-1B4B-683D-36F58C8BD52B",
+        "B0A82967-873E-1B4B-683D-36F58D9FD0B2"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-683D-36F58C8BD52B",
+          "examId": "B0A82967-873E-1B4B-683D-36F58949F617",
+          "taskId": "407840CA-DF82-437F-A460-874722893695",
+          "source": "第5次作业（共用）",
+          "sourceKey": "hw5",
+          "no": 15,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        },
+        {
+          "id": "B0A82967-873E-1B4B-683D-36F58D9FD0B2",
+          "examId": "B0A82967-873E-1B4B-683D-36F58949F617",
+          "taskId": "407840CA-DF82-437F-A460-874722893695",
+          "source": "第5次作业（共用）",
+          "sourceKey": "hw5",
+          "no": 17,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        },
+        {
+          "id": "3B38265D-3FA4-4218-A81C-5682C39A34A4",
+          "examId": "E2C7F524-8ED7-4800-8D69-ED201AE9AF1F",
+          "taskId": "1F9B57D0-878C-4FEF-9A85-161A7DC6F605",
+          "source": "TR_5",
+          "sourceKey": "tr5",
+          "no": 12,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": false
+        }
+      ]
+    },
+    {
+      "id": "034512D5-1CBC-43B4-B056-2DB3349E5B71",
+      "source": "TR_5",
+      "sourceKey": "tr5",
+      "examId": "E2C7F524-8ED7-4800-8D69-ED201AE9AF1F",
+      "taskId": "1F9B57D0-878C-4FEF-9A85-161A7DC6F605",
+      "no": 16,
+      "platformNo": 16,
+      "type": "判断题",
+      "score": 5,
+      "stem": "目前美的M.IoT平台已接入约69万台类型各异的工业设备，其中包括工程机械、纺织设备、农机、港航设备、注塑没备等，实时采集设备参数，构建一个普适中国制造的技术平台。 ()",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "answerTexts": [
+        "错误"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "目前美的miot平台已接入约69万台类型各异的工业设备其中包括工程机械纺织设备农机港航设备注塑没备等实时采集设备参数构建一个普适中国制造的技术平台",
+      "occurrences": 2,
+      "occurrenceNos": [
+        13,
+        16
+      ],
+      "occurrenceIds": [
+        "034512D5-1CBC-43B4-B056-2DB3349E5B71",
+        "B0A82967-873E-1B4B-683D-36F58C19A8F2"
+      ]
+    },
+    {
+      "id": "738772D6-D77A-4998-A474-8D7D7EC3FE31",
+      "source": "TR_5",
+      "sourceKey": "tr5",
+      "examId": "E2C7F524-8ED7-4800-8D69-ED201AE9AF1F",
+      "taskId": "1F9B57D0-878C-4FEF-9A85-161A7DC6F605",
+      "no": 17,
+      "platformNo": 17,
+      "type": "判断题",
+      "score": 5,
+      "stem": "ThingWonx是一个端到端的技术平台，它使工业互联网应用程序的开发人员可以快速地创建、部署及扩展企业级的工业互联网应用。()",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "正确"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "thingwonx是一个端到端的技术平台它使工业互联网应用程序的开发人员可以快速地创建部署及扩展企业级的工业互联网应用",
+      "occurrences": 2,
+      "occurrenceNos": [
+        17,
+        19
+      ],
+      "occurrenceIds": [
+        "738772D6-D77A-4998-A474-8D7D7EC3FE31",
+        "B0A82967-873E-1B4B-683D-36F58BC47989"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-683D-36F58BC47989",
+          "examId": "B0A82967-873E-1B4B-683D-36F58949F617",
+          "taskId": "407840CA-DF82-437F-A460-874722893695",
+          "source": "第5次作业（共用）",
+          "sourceKey": "hw5",
+          "no": 19,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
+      ]
+    },
+    {
+      "id": "3F801081-94E4-480B-B01B-C940F19D6F1E",
+      "source": "TR_5",
+      "sourceKey": "tr5",
+      "examId": "E2C7F524-8ED7-4800-8D69-ED201AE9AF1F",
+      "taskId": "1F9B57D0-878C-4FEF-9A85-161A7DC6F605",
+      "no": 20,
+      "platformNo": 20,
+      "type": "判断题",
+      "score": 5,
+      "stem": "2013年，瑞士的ABB公司率先推出了一种名为Predx公有云平台，随后其他公司也纷纷加入。()",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "answerTexts": [
+        "错误"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "2013年瑞士的abb公司率先推出了一种名为predx公有云平台随后其他公司也纷纷加入",
+      "occurrences": 2,
+      "occurrenceNos": [
+        16,
+        20
+      ],
+      "occurrenceIds": [
+        "3F801081-94E4-480B-B01B-C940F19D6F1E",
+        "B0A82967-873E-1B4B-683D-36F58D0A3664"
+      ]
+    },
+    {
+      "id": "B07B41F0-0F36-4555-B821-A979A9484A8A",
+      "source": "TR_6",
+      "sourceKey": "tr6",
+      "examId": "4CF4B969-E8BC-49A4-B4AE-7E379F8C2BCE",
+      "taskId": "61058ED8-2818-4263-8908-B3EBE0460398",
+      "no": 1,
+      "platformNo": 1,
+      "type": "单选题",
+      "score": 5,
+      "stem": "顺丰DHL采用基于（ ）的工业互联网架构。",
+      "options": [
+        {
+          "key": "A",
+          "text": "联通云"
+        },
+        {
+          "key": "B",
+          "text": "百度云"
+        },
+        {
+          "key": "C",
+          "text": "阿里云"
+        },
+        {
+          "key": "D",
+          "text": "华为云"
+        }
+      ],
+      "answer": "D",
+      "answerTexts": [
+        "华为云"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "顺丰dhl采用基于的工业互联网架构",
+      "occurrences": 4,
+      "occurrenceNos": [
+        1,
+        5,
+        6,
+        8
+      ],
+      "occurrenceIds": [
+        "A5876763-1A6E-4E82-B0C1-E0D18D6630EC",
+        "B07B41F0-0F36-4555-B821-A979A9484A8A",
+        "B0A82967-873E-1B4B-783D-37093AE3381D",
+        "B0A82967-873E-1B4B-783D-37093C902AEF"
+      ]
+    },
+    {
+      "id": "A86A8B35-94B2-46FF-A9F2-BF51709CA240",
+      "source": "TR_6",
+      "sourceKey": "tr6",
+      "examId": "4CF4B969-E8BC-49A4-B4AE-7E379F8C2BCE",
+      "taskId": "61058ED8-2818-4263-8908-B3EBE0460398",
+      "no": 2,
+      "platformNo": 2,
+      "type": "单选题",
+      "score": 5,
+      "stem": "智慧水务运营管控平台系统架构包括统一上云、智能分析与故障预警、（ ）、提升后市场效益。",
+      "options": [
+        {
+          "key": "A",
+          "text": "全程可视化"
+        },
+        {
+          "key": "B",
+          "text": "数字模拟"
+        },
+        {
+          "key": "C",
+          "text": "快速传输系统"
+        },
+        {
+          "key": "D",
+          "text": "数据分析平台"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "全程可视化"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "智慧水务运营管控平台系统架构包括统一上云智能分析与故障预警提升后市场效益",
+      "occurrences": 4,
+      "occurrenceNos": [
+        2,
+        8,
+        10
+      ],
+      "occurrenceIds": [
+        "06735729-4712-4D82-BAAA-6446BECA92BB",
+        "A86A8B35-94B2-46FF-A9F2-BF51709CA240",
+        "B0A82967-873E-1B4B-783D-37093B2C4A68",
+        "B0A82967-873E-1B4B-783D-37093BED7E52"
+      ]
+    },
+    {
+      "id": "34BEDDD5-7AE4-408C-B3E5-B2920BED0CDD",
+      "source": "TR_6",
+      "sourceKey": "tr6",
+      "examId": "4CF4B969-E8BC-49A4-B4AE-7E379F8C2BCE",
+      "taskId": "61058ED8-2818-4263-8908-B3EBE0460398",
+      "no": 3,
+      "platformNo": 3,
+      "type": "单选题",
+      "score": 5,
+      "stem": "5G智慧港口安全方案不包括（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "基于“云-网-边一端”安全治理模式"
+        },
+        {
+          "key": "B",
+          "text": "面向业务软件定义安全"
+        },
+        {
+          "key": "C",
+          "text": "保证港口业务安全开展"
+        },
+        {
+          "key": "D",
+          "text": "引入人工智能安全方案"
+        }
+      ],
+      "answer": "D",
+      "answerTexts": [
+        "引入人工智能安全方案"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "5g智慧港口安全方案不包括",
+      "occurrences": 2,
+      "occurrenceNos": [
+        3,
+        5
+      ],
+      "occurrenceIds": [
+        "34BEDDD5-7AE4-408C-B3E5-B2920BED0CDD",
+        "B0A82967-873E-1B4B-783D-37093CC52EC3"
+      ]
+    },
+    {
+      "id": "D27E7059-E51A-47F2-9B69-D6A7E3BC757A",
+      "source": "TR_6",
+      "sourceKey": "tr6",
+      "examId": "4CF4B969-E8BC-49A4-B4AE-7E379F8C2BCE",
+      "taskId": "61058ED8-2818-4263-8908-B3EBE0460398",
+      "no": 4,
+      "platformNo": 4,
+      "type": "单选题",
+      "score": 5,
+      "stem": "“智能锅炉”将是锅炉企业未来的发展方向，主要运用数据感知、数据分析和（ ）技术。",
+      "options": [
+        {
+          "key": "A",
+          "text": "分布式计算"
+        },
+        {
+          "key": "B",
+          "text": "数据挖掘"
+        },
+        {
+          "key": "C",
+          "text": "智能计算"
+        },
+        {
+          "key": "D",
+          "text": "5G输送"
+        }
+      ],
+      "answer": "C",
+      "answerTexts": [
+        "智能计算"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "智能锅炉将是锅炉企业未来的发展方向主要运用数据感知数据分析和技术",
+      "occurrences": 4,
+      "occurrenceNos": [
+        1,
+        4,
+        7,
+        9
+      ],
+      "occurrenceIds": [
+        "0F2C7CD1-07C8-4408-8484-B54EC3E163B2",
+        "B0A82967-873E-1B4B-783D-37093B9A1424",
+        "B0A82967-873E-1B4B-783D-37093C6D69C1",
+        "D27E7059-E51A-47F2-9B69-D6A7E3BC757A"
+      ]
+    },
+    {
+      "id": "690C7894-9D8E-4D0D-81FA-F2A0F3B434EF",
+      "source": "TR_6",
+      "sourceKey": "tr6",
+      "examId": "4CF4B969-E8BC-49A4-B4AE-7E379F8C2BCE",
+      "taskId": "61058ED8-2818-4263-8908-B3EBE0460398",
+      "no": 6,
+      "platformNo": 6,
+      "type": "单选题",
+      "score": 5,
+      "stem": "农业大数据中心包含农业信息化综合服务模块、（ ）、农业旅游模块这三个模块。",
+      "options": [
+        {
+          "key": "A",
+          "text": "农业电商模块"
+        },
+        {
+          "key": "B",
+          "text": "农业运输模块"
+        },
+        {
+          "key": "C",
+          "text": "农业智能模块"
+        },
+        {
+          "key": "D",
+          "text": "农业市场模块"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "农业电商模块"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "农业大数据中心包含农业信息化综合服务模块农业旅游模块这三个模块",
+      "occurrences": 4,
+      "occurrenceNos": [
+        4,
+        6,
+        7,
+        9
+      ],
+      "occurrenceIds": [
+        "690C7894-9D8E-4D0D-81FA-F2A0F3B434EF",
+        "B0A82967-873E-1B4B-783D-37093B58ECD6",
+        "B0A82967-873E-1B4B-783D-37093C1D86B8",
+        "F0002CCA-37C5-43CD-A5B1-8915C1EB99D3"
+      ]
+    },
+    {
+      "id": "BBE51894-7FE3-4496-A404-51461C65D52A",
+      "source": "TR_6",
+      "sourceKey": "tr6",
+      "examId": "4CF4B969-E8BC-49A4-B4AE-7E379F8C2BCE",
+      "taskId": "61058ED8-2818-4263-8908-B3EBE0460398",
+      "no": 10,
+      "platformNo": 10,
+      "type": "单选题",
+      "score": 5,
+      "stem": "统一上云的运维方式，实现了移动化、数字化、（ ）的管理。",
+      "options": [
+        {
+          "key": "A",
+          "text": "系统化"
+        },
+        {
+          "key": "B",
+          "text": "快速化"
+        },
+        {
+          "key": "C",
+          "text": "智能化"
+        },
+        {
+          "key": "D",
+          "text": "集中化"
+        }
+      ],
+      "answer": "D",
+      "answerTexts": [
+        "集中化"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "统一上云的运维方式实现了移动化数字化的管理",
+      "occurrences": 2,
+      "occurrenceNos": [
+        3,
+        10
+      ],
+      "occurrenceIds": [
+        "B0A82967-873E-1B4B-783D-37093BC900EA",
+        "BBE51894-7FE3-4496-A404-51461C65D52A"
+      ]
+    },
+    {
+      "id": "715220F8-5E6E-44E7-9D60-B64C7FCD9F0F",
+      "source": "TR_6",
+      "sourceKey": "tr6",
+      "examId": "4CF4B969-E8BC-49A4-B4AE-7E379F8C2BCE",
+      "taskId": "61058ED8-2818-4263-8908-B3EBE0460398",
+      "no": 11,
+      "platformNo": 11,
+      "type": "判断题",
+      "score": 5,
+      "stem": "基于华为云工业互联网服务，将物流运输、仓储、配送各个环节数据实时汇入云端，缩短了供应商周转时间。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "正确"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "基于华为云工业互联网服务将物流运输仓储配送各个环节数据实时汇入云端缩短了供应商周转时间",
+      "occurrences": 4,
+      "occurrenceNos": [
+        11,
+        12,
+        18,
+        19
+      ],
+      "occurrenceIds": [
+        "715220F8-5E6E-44E7-9D60-B64C7FCD9F0F",
+        "A1DA12AF-AAED-4930-84DC-257D822546E6",
+        "B0A82967-873E-1B4B-783D-37093CED1A67",
+        "B0A82967-873E-1B4B-783D-37093E1AFB1D"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-783D-37093CED1A67",
+          "examId": "B0A82967-873E-1B4B-783D-37093AAC486F",
+          "taskId": "1BF0951D-96EA-4EF8-8AA2-ED13E54F1B09",
+          "source": "第6次作业（共用）",
+          "sourceKey": "hw6",
+          "no": 18,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        },
+        {
+          "id": "B0A82967-873E-1B4B-783D-37093E1AFB1D",
+          "examId": "B0A82967-873E-1B4B-783D-37093AAC486F",
+          "taskId": "1BF0951D-96EA-4EF8-8AA2-ED13E54F1B09",
+          "source": "第6次作业（共用）",
+          "sourceKey": "hw6",
+          "no": 19,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        },
+        {
+          "id": "A1DA12AF-AAED-4930-84DC-257D822546E6",
+          "examId": "4CF4B969-E8BC-49A4-B4AE-7E379F8C2BCE",
+          "taskId": "61058ED8-2818-4263-8908-B3EBE0460398",
+          "source": "TR_6",
+          "sourceKey": "tr6",
+          "no": 12,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": false
+        }
+      ]
+    },
+    {
+      "id": "704CB6C4-A4CA-4DF6-BCF0-CFC296C72FAF",
+      "source": "TR_6",
+      "sourceKey": "tr6",
+      "examId": "4CF4B969-E8BC-49A4-B4AE-7E379F8C2BCE",
+      "taskId": "61058ED8-2818-4263-8908-B3EBE0460398",
+      "no": 13,
+      "platformNo": 13,
+      "type": "判断题",
+      "score": 5,
+      "stem": "东方国信是一家集大数据、云计算及移动互联三大技术体系，以自主研发的大数据产品及解决方案服务于行业的技术公司。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "正确"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "东方国信是一家集大数据云计算及移动互联三大技术体系以自主研发的大数据产品及解决方案服务于行业的技术公司",
+      "occurrences": 2,
+      "occurrenceNos": [
+        13,
+        14
+      ],
+      "occurrenceIds": [
+        "704CB6C4-A4CA-4DF6-BCF0-CFC296C72FAF",
+        "B0A82967-873E-1B4B-783D-37093E53354F"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-783D-37093E53354F",
+          "examId": "B0A82967-873E-1B4B-783D-37093AAC486F",
+          "taskId": "1BF0951D-96EA-4EF8-8AA2-ED13E54F1B09",
+          "source": "第6次作业（共用）",
+          "sourceKey": "hw6",
+          "no": 14,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
+      ]
+    },
+    {
+      "id": "903C7E10-ACEB-4E62-910C-F7DC4427F965",
+      "source": "TR_6",
+      "sourceKey": "tr6",
+      "examId": "4CF4B969-E8BC-49A4-B4AE-7E379F8C2BCE",
+      "taskId": "61058ED8-2818-4263-8908-B3EBE0460398",
+      "no": 14,
+      "platformNo": 14,
+      "type": "判断题",
+      "score": 5,
+      "stem": "智慧水务运营云平台彻底改变了传统环保设施的运维模式通过大数据、云计算、GIS信息技术等。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "正确"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "智慧水务运营云平台彻底改变了传统环保设施的运维模式通过大数据云计算gis信息技术等",
+      "occurrences": 2,
+      "occurrenceNos": [
+        14,
+        17
+      ],
+      "occurrenceIds": [
+        "903C7E10-ACEB-4E62-910C-F7DC4427F965",
+        "B0A82967-873E-1B4B-783D-37093D4CAB51"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-783D-37093D4CAB51",
+          "examId": "B0A82967-873E-1B4B-783D-37093AAC486F",
+          "taskId": "1BF0951D-96EA-4EF8-8AA2-ED13E54F1B09",
+          "source": "第6次作业（共用）",
+          "sourceKey": "hw6",
+          "no": 17,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
+      ]
+    },
+    {
+      "id": "865FE117-8123-4AA7-9F7F-FCFBDA68F551",
+      "source": "TR_6",
+      "sourceKey": "tr6",
+      "examId": "4CF4B969-E8BC-49A4-B4AE-7E379F8C2BCE",
+      "taskId": "61058ED8-2818-4263-8908-B3EBE0460398",
+      "no": 15,
+      "platformNo": 15,
+      "type": "判断题",
+      "score": 5,
+      "stem": "华为云深度学习和数据分析，上层应用包括人脸识别、行为品控分析、分拣流水线监控、数据可视化。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "正确"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "华为云深度学习和数据分析上层应用包括人脸识别行为品控分析分拣流水线监控数据可视化",
+      "occurrences": 4,
+      "occurrenceNos": [
+        11,
+        15,
+        16
+      ],
+      "occurrenceIds": [
+        "07D53E33-0123-4FFF-B4BF-E4A31F0D6C9E",
+        "865FE117-8123-4AA7-9F7F-FCFBDA68F551",
+        "B0A82967-873E-1B4B-783D-37093D17C3B5",
+        "B0A82967-873E-1B4B-783D-37093E870955"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-783D-37093D17C3B5",
+          "examId": "B0A82967-873E-1B4B-783D-37093AAC486F",
+          "taskId": "1BF0951D-96EA-4EF8-8AA2-ED13E54F1B09",
+          "source": "第6次作业（共用）",
+          "sourceKey": "hw6",
+          "no": 11,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        },
+        {
+          "id": "B0A82967-873E-1B4B-783D-37093E870955",
+          "examId": "B0A82967-873E-1B4B-783D-37093AAC486F",
+          "taskId": "1BF0951D-96EA-4EF8-8AA2-ED13E54F1B09",
+          "source": "第6次作业（共用）",
+          "sourceKey": "hw6",
+          "no": 16,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        },
+        {
+          "id": "07D53E33-0123-4FFF-B4BF-E4A31F0D6C9E",
+          "examId": "4CF4B969-E8BC-49A4-B4AE-7E379F8C2BCE",
+          "taskId": "61058ED8-2818-4263-8908-B3EBE0460398",
+          "source": "TR_6",
+          "sourceKey": "tr6",
+          "no": 16,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": false
+        }
+      ]
+    },
+    {
+      "id": "AB03DD89-1A16-4BD4-858E-8A824FEE5B60",
+      "source": "TR_6",
+      "sourceKey": "tr6",
+      "examId": "4CF4B969-E8BC-49A4-B4AE-7E379F8C2BCE",
+      "taskId": "61058ED8-2818-4263-8908-B3EBE0460398",
+      "no": 17,
+      "platformNo": 17,
+      "type": "判断题",
+      "score": 5,
+      "stem": "智能锅炉云平台主要运用平台IaaS、SaaS层。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "answerTexts": [
+        "错误"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "智能锅炉云平台主要运用平台iaassaas层",
+      "occurrences": 2,
+      "occurrenceNos": [
+        12,
+        17
+      ],
+      "occurrenceIds": [
+        "AB03DD89-1A16-4BD4-858E-8A824FEE5B60",
+        "B0A82967-873E-1B4B-783D-37093D6A7446"
+      ]
+    },
+    {
+      "id": "BADFE0A4-9479-4E54-9C6B-912D5B1C8763",
+      "source": "TR_6",
+      "sourceKey": "tr6",
+      "examId": "4CF4B969-E8BC-49A4-B4AE-7E379F8C2BCE",
+      "taskId": "61058ED8-2818-4263-8908-B3EBE0460398",
+      "no": 18,
+      "platformNo": 18,
+      "type": "判断题",
+      "score": 5,
+      "stem": "智能分析与故障预警是通过主流工业控制器实现的。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "answerTexts": [
+        "错误"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "智能分析与故障预警是通过主流工业控制器实现的",
+      "occurrences": 4,
+      "occurrenceNos": [
+        13,
+        18,
+        19,
+        20
+      ],
+      "occurrenceIds": [
+        "B0A82967-873E-1B4B-783D-37093D9451C2",
+        "B0A82967-873E-1B4B-783D-37093DC90D9C",
+        "B6194DA7-56F8-4FC6-B11B-82C4582B0557",
+        "BADFE0A4-9479-4E54-9C6B-912D5B1C8763"
+      ]
+    },
+    {
+      "id": "496A0718-9EB6-478D-BB75-E6143BBFF493",
+      "source": "TR_6",
+      "sourceKey": "tr6",
+      "examId": "4CF4B969-E8BC-49A4-B4AE-7E379F8C2BCE",
+      "taskId": "61058ED8-2818-4263-8908-B3EBE0460398",
+      "no": 20,
+      "platformNo": 20,
+      "type": "判断题",
+      "score": 5,
+      "stem": "数据分析层，既包含相关涉农企业和政府职能部门的现有数据汇聚，也包含农业物联网实时数据采集节点，对于形式多样的数据进行海量采集。（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "answerTexts": [
+        "正确"
+      ],
+      "explanation": "解析：暂无解析",
+      "stemKey": "数据分析层既包含相关涉农企业和政府职能部门的现有数据汇聚也包含农业物联网实时数据采集节点对于形式多样的数据进行海量采集",
+      "occurrences": 2,
+      "occurrenceNos": [
+        15,
+        20
+      ],
+      "occurrenceIds": [
+        "496A0718-9EB6-478D-BB75-E6143BBFF493",
+        "B0A82967-873E-1B4B-783D-37093DE3E286"
+      ],
+      "variants": [
+        {
+          "id": "B0A82967-873E-1B4B-783D-37093DE3E286",
+          "examId": "B0A82967-873E-1B4B-783D-37093AAC486F",
+          "taskId": "1BF0951D-96EA-4EF8-8AA2-ED13E54F1B09",
+          "source": "第6次作业（共用）",
+          "sourceKey": "hw6",
+          "no": 15,
+          "answer": "B",
+          "answerTexts": [
+            "错误"
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "fallback": true
+        }
       ]
     }
   ]
