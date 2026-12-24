@@ -1,13 +1,43 @@
-# 智慧职教 SPOC 题库助手
+# 智慧职教 SPOC 题库助手 + OCS 融合版
 
 [![Validate](https://github.com/Wangxiaolu0716/icve-bank-helper/actions/workflows/validate.yml/badge.svg)](https://github.com/Wangxiaolu0716/icve-bank-helper/actions/workflows/validate.yml)
 
 作者：[@超级宅王小路](https://github.com/Wangxiaolu0716)
 
-用于智慧职教 `zjy2.icve.com.cn` 学习空间的 Edge / ScriptCat 用户脚本，内置《工业互联网导论》复习题与作业题，去重后共 **444 题**。
+本仓库提供两个用户脚本：
+
+- **OCS 融合版（推荐）**：`ocs_enhanced.user.js`，以 [OCS 网课助手](https://github.com/ocsjs/ocsjs) 5.11.0（MIT）为底包，加入《工业互联网导论》444 题题库助手和超星学习通 DS4.1 满分助手。
+- **轻量版**：`icve_userscript.user.js`，只负责智慧职教 `zjy2.icve.com.cn` 的 444 题题库助手。
+
+两个版本里的智慧职教题库相同，均内置《工业互联网导论》复习题与作业题，去重后共 **444 题**。
+
+## OCS 融合版（v5.11.0.1）
+
+`ocs_enhanced.user.js` 的特点：
+
+- **完整保留 OCS 5.11.0 主体功能**：支持超星学习通、智慧树、职教云、智慧职教、中国大学 MOOC 等 OCS 支持的平台。
+- **加入智慧职教 SPOC 题库助手（v1.2.0）**：444 题、自适应题目与选项乱序、按作业答案版本匹配、抓详情页答案、导入导出题库。
+- **加入超星作业满分助手（DS4.1，v0.2.4）**：调用答题服务作答 → 自动提交 → 读取分数 → 未满分抓错题/正确答案并重做，循环直到满分；考试默认只填不交。
+- **冲突保护**：只让对应模块在各自站点运行；未填写答题服务时不会自动作答或提交；超星模块的学习通域名保护避免污染其他 OCS 支持站点。
+
+### 安装融合版
+
+在 Edge 中安装 ScriptCat 后，打开：
+
+https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/ocs_enhanced.user.js
+
+ScriptCat 自动弹出安装页，点右上角 **安装** 即可。安装页也提供按钮：**https://cjzwxl.me/icve-bank-helper/**。
+
+### 融合版使用注意
+
+1. **先禁用旧脚本**：如果 ScriptCat 里还装着旧 OCS、旧的「超星作业满分助手」或旧的 `icve` 题库助手，安装融合版后请禁用/删除它们，避免两个面板、重复作答或重复提交。
+2. **超星满分助手需要配置答题服务**：打开超星页面后，在「超星满分助手」面板点 **⚙ 设置**，填写你自己的 **答题服务** 地址和 **Token**，再保存。原 4.1 脚本里硬编码的服务地址与 Token 没有写入公开仓库；未填写时自动作答和自动提交会被阻止。
+3. **不要同时开两个自动答题**：OCS 自身的「自动答题」和超星满分助手都可能自动填答/提交，建议只启用其中一个。
+4. **来源说明**：融合版包含 OCS 5.11.0（MIT，Copyright (c) 2022 enncy）。原始许可证与来源见 [`vendor/ocs/LICENSE`](vendor/ocs/LICENSE) 和 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
 
 ## 更新记录
 
+- **融合版 5.11.0.1**：加入 OCS 5.11.0 融合版（`ocs_enhanced.user.js`），整合 444 题智慧职教题库与超星 DS4.1 满分助手；新增构建/校验脚本，并把 4.1 脚本中的服务地址与 Token 改为面板配置。
 - **v1.2.0**：仓库加入用户脚本模板、用户脚本/Excel/CSV 构建脚本、校验脚本与 GitHub Actions；面板新增「清空附加」按钮。
 - **v1.1.2**：浏览器本地附加题库里与内置题库题干相同、答案相同的重复条目，在合并时自动忽略，不再重复计数；同时修正 TR_ 系列作业的名称识别。
 - 题库由 400 道复习题（去重）+ 本次新增 **44 道作业题**组成，共 **444 题**。
@@ -17,7 +47,7 @@
 - 同一题干在不同作业中平台答案不一致时，题库会保留一个主答案，并记录 **按作业区分的答案版本**（当前 27 道题、45 个版本）。脚本作答时会按当前作业 ID 优先匹配对应版本。
 - 题库按题干文字精确去重；平台题干有错别字或改写时保留独立条目，保证作答时能匹配到。
 
-## 功能
+## 智慧职教题库功能
 
 - **诊断页面**：识别作答页 / 详情页，显示题目数与题库匹配数。
 - **一键作答**：按题库自动填涂，只填不交。
@@ -27,7 +57,7 @@
 - **题库管理**：导入 / 导出 JSON，支持继续补充新作业。
 - **清空附加**：清空浏览器里保存的附加题库；内置题库不受影响。
 
-## 安装
+## 安装轻量版
 
 在线安装页：**https://cjzwxl.me/icve-bank-helper/**
 
@@ -41,7 +71,7 @@
 
 已安装旧版的用户，请在 ScriptCat 里检查更新，或重新打开安装页安装一次。
 
-## 使用
+## 轻量版使用
 
 - **作答页**：面板显示匹配情况，点 **一键作答** 自动填涂；需要提交时点 **提交** 并确认。
 - **详情页**：自动抓取官方答案；也可手动点 **抓取答案**。
@@ -54,33 +84,43 @@
 
 | 文件 | 说明 |
 |---|---|
-| `icve_userscript.user.js` | 用户脚本 v1.2.0（内置 444 题题库与答案版本） |
+| `ocs_enhanced.user.js` | OCS 5.11.0 融合版（444 题题库 + 超星 DS4.1 满分助手），推荐 |
+| `icve_userscript.user.js` | 轻量版 v1.2.0（仅智慧职教 444 题题库助手） |
 | `icve_bank.xlsx` | Excel：全部去重 444 题、新增作业题 44 题、复习题原卷、来源统计、答案版本 |
 | `icve_bank.json` | 去重题库 JSON（含 `variants` 按作业答案版本） |
 | `icve_bank.csv` | 去重题库 CSV（444 题） |
+| `vendor/ocs/ocs.user.js` | OCS 5.11.0 官方发布脚本快照（MIT，保留原许可证） |
+| `plugins/cx_fullmark.user.js` | 适配后的超星满分助手模块（已去敏、加保护） |
 
 ## 重建 / 校验（维护）
 
 `icve_bank.json` 是题库数据源；修改后可以直接重建发布文件：
 
 ```bash
-# 1. 重建用户脚本
+# 1. 重建轻量版与融合版用户脚本
 node src/build_userscript.js
+node src/build_combined.js
 
 # 2. 重建 Excel / CSV（需要 xlsxwriter）
 python -m pip install -r requirements-dev.txt
 python src/build_release_files.py
 
-# 3. 校验题库、CSV、xlsx 与内置题库
+# 3. 校验题库、CSV、xlsx 与两个用户脚本
 python src/validate_bank.py
+node src/validate_combined.js
 node --check icve_userscript.user.js
+node --check ocs_enhanced.user.js
 ```
 
-- `src/icve_userscript.template.js`：用户脚本模板（`__BANK_JSON__` 占位符）
+- `src/icve_userscript.template.js`：轻量版用户脚本模板（`__BANK_JSON__` 占位符）
 - `src/build_userscript.js`：把 `icve_bank.json` 嵌入模板，生成 `icve_userscript.user.js`
+- `src/build_combined.js`：读取 OCS 发布脚本、轻量版与超星模块，生成 `ocs_enhanced.user.js`
 - `src/build_release_files.py`：生成 `icve_bank.xlsx` 与 `icve_bank.csv`
-- `src/validate_bank.py`：检查题库结构、答案版本、CSV、xlsx 和内置题库是否同步
+- `src/validate_bank.py`：检查题库结构、答案版本、CSV、xlsx 和轻量版内置题库
+- `src/validate_combined.js`：检查融合版元数据、模块来源、域名保护与配置安全
 - `src/data/official_review_408.json`：官方复习题1/2 原始 408 题，用于 Excel 中的复习题原卷工作表
+- `vendor/ocs/ocs.user.js`、`vendor/ocs/LICENSE`：OCS 5.11.0 快照与原始 MIT 许可证
+- `plugins/cx_fullmark.user.js`：已去敏的超星 DS4.1 满分助手模块
 - `.github/workflows/validate.yml`：每次 push / PR 自动检查脚本语法、重建同步和题库完整性
 
 ## 数据说明
@@ -88,4 +128,5 @@ node --check icve_userscript.user.js
 - 复习题1/2 以官方 Word 为准，408/408 答案一致；作业题答案取自平台详情页的实际作答记录。
 - 部分“共用”作业的判断题平台答案与复习题/TR 题集相反（例如整组标为“错误”）；这类差异保留在答案版本中，不会覆盖主答案。
 - 浏览器本地附加题库里与内置题答案相同的重复条目会在合并时自动忽略；答案不同的用户条目会保留。
-- 脚本不包含账号密码或 Cookie，只匹配 `https://zjy2.icve.com.cn/study/*`；每个人使用自己的智慧职教登录状态。
+- 轻量版只匹配 `https://zjy2.icve.com.cn/study/*`；融合版另匹配 OCS 支持的所有站点，但内部模块仍按站点启用。
+- 脚本不包含账号密码或 Cookie；智慧职教使用每个人自己的登录状态。融合版包含的 OCS、超星满分助手凭据由用户在自己的面板中配置。

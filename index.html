@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>智慧职教 SPOC 题库助手</title>
+<title>智慧职教题库助手 + OCS 融合版</title>
 <style>
   :root {
     --bg: #0b1020;
@@ -74,29 +74,43 @@
 </head>
 <body>
 <main class="wrap">
-  <span class="eyebrow">Edge · ScriptCat 用户脚本 · v1.2.0 · 444 题</span>
-  <h1>智慧职教 SPOC 题库助手</h1>
-  <p class="sub">内置《工业互联网导论》题库 444 题（复习题 + 作业题），支持文字匹配自动作答、按作业答案版本、抓取详情页官方答案与题库导入导出。选项乱序不受影响。</p>
+  <span class="eyebrow">Edge · ScriptCat 用户脚本 · OCS 5.11.0 融合版 · 444 题</span>
+  <h1>智慧职教题库助手 + OCS 融合版</h1>
+  <p class="sub">基于 OCS 5.11.0 的融合脚本，加入《工业互联网导论》444 题题库、按作业答案版本、超星学习通 DS4.1 满分助手；同时保留轻量版 444 题题库脚本。</p>
 
   <div class="actions">
-    <a class="btn primary" href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_userscript.user.js">安装脚本（ScriptCat）</a>
+    <a class="btn primary" href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/ocs_enhanced.user.js">安装融合版（OCS + 题库 + 超星满分）</a>
+    <a class="btn ghost" href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_userscript.user.js">安装轻量版（仅 444 题）</a>
     <a class="btn ghost" href="https://github.com/Wangxiaolu0716/icve-bank-helper">查看 GitHub 仓库</a>
     <a class="btn ghost" href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_bank.xlsx">下载题库 Excel</a>
   </div>
-  <p class="hint">点「安装脚本」后，装有 ScriptCat 的 Edge 会自动弹出安装页，点右上角「安装」即可。没装 ScriptCat 请先到 Edge 扩展商店安装它。装过旧版可重新打开安装页升级。</p>
+  <p class="hint">装有 ScriptCat 的 Edge 会自动弹出安装页，点右上角「安装」即可。融合版包含 OCS 5.11.0；如果仍装着旧版 OCS、旧版超星满分助手或旧版 icve 题库助手，建议先禁用/删除，避免重复面板和重复作答。</p>
+
+  <section class="card">
+    <h2>融合版使用提示</h2>
+    <ul class="steps">
+      <li>在 ScriptCat 中安装 <strong>OCS 融合版</strong>。</li>
+      <li>「超星作业满分助手」首次使用前，打开学习通答题页，在面板点 <strong>设置</strong>，填写自己的<strong>答题服务</strong>与 <strong>Token</strong> 并保存。</li>
+      <li>不要同时开启 OCS 自带的自动答题和超星满分助手的自动答题。</li>
+      <li>OCS 5.11.0 部分原样保留，MIT 许可证与来源见仓库 <code>vendor/ocs/</code> 与 <code>THIRD_PARTY_NOTICES.md</code>。</li>
+    </ul>
+  </section>
 
   <section class="card">
     <h2>三步使用</h2>
     <ol class="steps">
       <li>在 Edge 扩展商店安装 <code>ScriptCat</code>。</li>
-      <li>点击本页的 <strong>安装脚本（ScriptCat）</strong>，在 ScriptCat 安装页点 <strong>安装</strong>。</li>
-      <li>打开智慧职教学习空间（<code>zjy2.icve.com.cn/study/</code>），右上角出现「智慧职教题库助手」面板。</li>
+      <li>点击本页的 <strong>安装融合版</strong>（或轻量版），在 ScriptCat 安装页点 <strong>安装</strong>。</li>
+      <li>打开智慧职教学习空间（<code>zjy2.icve.com.cn/study/</code>），右上角出现「智慧职教题库助手」面板；进入学习通等其他 OCS 支持的页面时会出现 OCS 面板。</li>
     </ol>
   </section>
 
   <section class="card">
     <h2>主要功能</h2>
     <div class="grid">
+      <div class="feat"><h3>OCS 5.11.0 全功能</h3><p>保留 OCS 原有的多平台课程学习、任务和作业能力，融合版可直接使用。</p></div>
+      <div class="feat"><h3>超星 DS4.1 满分助手</h3><p>接入自己的答题服务，自动作答、提交、读分，未满分抓错题并重做，循环直到满分。</p></div>
+      <div class="feat"><h3>模块隔离与保护</h3><p>智慧职教和超星模块只在各自站点启动；未配置答题服务时不会自动作答或提交。</p></div>
       <div class="feat"><h3>文字匹配，乱序无忧</h3><p>先按题目 ID，再按题干文字匹配；答案按正确选项文字匹配当前选项，不看 A/B/C/D 顺序。</p></div>
       <div class="feat"><h3>按作业匹配答案版本</h3><p>同一题干在不同作业中答案不一致时，按当前作业 ID 匹配对应答案版本。</p></div>
       <div class="feat"><h3>一键作答</h3><p>作答页只填不交；需要提交时可再点面板的「提交」。</p></div>
@@ -110,7 +124,8 @@
   <section class="card">
     <h2>文件下载</h2>
     <div class="links">
-      <a href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_userscript.user.js">用户脚本 .user.js</a>
+      <a href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/ocs_enhanced.user.js">OCS 融合版脚本 .user.js</a>
+      <a href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_userscript.user.js">轻量版用户脚本 .user.js</a>
       <a href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_bank.xlsx">Excel 题库</a>
       <a href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_bank.json">去重 JSON</a>
       <a href="https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_bank.csv">去重 CSV</a>
@@ -119,6 +134,7 @@
 
   <footer>
     <span>作者：<a href="https://github.com/Wangxiaolu0716">@超级宅王小路</a></span>
+    <span>OCS 5.11.0 © 2022 enncy（MIT）</span>
     <span>脚本会从本仓库检查更新</span>
   </footer>
 </main>

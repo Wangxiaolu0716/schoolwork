@@ -29,12 +29,18 @@ jobs:
         run: python3 -m pip install -r requirements-dev.txt
 
       - name: Check userscript syntax
-        run: node --check icve_userscript.user.js
+        run: |
+          node --check icve_userscript.user.js
+          node --check ocs_enhanced.user.js
 
-      - name: Rebuild userscript and check it is in sync
+      - name: Rebuild userscripts and check they are in sync
         run: |
           node src/build_userscript.js
-          git diff --exit-code -- icve_userscript.user.js
+          node src/build_combined.js
+          git diff --exit-code -- icve_userscript.user.js ocs_enhanced.user.js
+
+      - name: Validate combined userscript
+        run: node src/validate_combined.js
 
       - name: Rebuild Excel/CSV
         run: python3 src/build_release_files.py

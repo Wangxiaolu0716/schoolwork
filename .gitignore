@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 .DS_Store
+*.local.js
+*.local.json
+*.local.user.js
