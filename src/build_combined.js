@@ -63,7 +63,8 @@ const cx = splitUserscript(cxPath, 'cx');
 const ocsVersion = getOne(ocs.meta, 'version', 'OCS');
 const icveVersion = getOne(icve.meta, 'version', 'icve');
 const cxVersion = getOne(cx.meta, 'version', 'cx');
-const combinedVersion = `${ocsVersion}.2`;
+// ScriptCat requires semantic versioning: MAJOR.MINOR.PATCH (three numeric parts).
+const combinedVersion = '5.12.0';
 
 // Keep OCS's grants, matches and connect targets, then add anything the
 // helper modules need. Drop @noframes because OCS needs to run in frames.

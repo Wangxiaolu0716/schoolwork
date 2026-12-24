@@ -56,8 +56,8 @@ if (!errors.length) {
   const ocsVersion = one(ocs.meta, 'version');
   const combinedVersion = one(combined.meta, 'version');
 
-  if (combinedVersion !== `${ocsVersion}.2`) {
-    fail(`combined 版本 ${combinedVersion} != OCS ${ocsVersion}.2`);
+  if (!/^\d+\.\d+\.\d+$/.test(String(combinedVersion || ''))) {
+    fail(`combined 版本 ${combinedVersion} 不是合法的三段式 semver`);
   }
   if (one(combined.meta, 'name') !== '宇宙超级无敌答题助手') {
     fail('combined @name 不是“宇宙超级无敌答题助手”');
