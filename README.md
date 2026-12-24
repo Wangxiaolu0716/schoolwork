@@ -1,4 +1,4 @@
-# 智慧职教 SPOC 题库助手 + OCS 融合版
+# 宇宙超级无敌答题助手
 
 [![Validate](https://github.com/Wangxiaolu0716/icve-bank-helper/actions/workflows/validate.yml/badge.svg)](https://github.com/Wangxiaolu0716/icve-bank-helper/actions/workflows/validate.yml)
 
@@ -6,21 +6,21 @@
 
 本仓库提供两个用户脚本：
 
-- **OCS 融合版（推荐）**：`ocs_enhanced.user.js`，以 [OCS 网课助手](https://github.com/ocsjs/ocsjs) 5.11.0（MIT）为底包，加入《工业互联网导论》444 题题库助手和超星学习通 DS4.1 满分助手。
+- **宇宙超级无敌答题助手（推荐）**：`ocs_enhanced.user.js`，以 [OCS 网课助手](https://github.com/ocsjs/ocsjs) 5.11.0（MIT）为底包，加入《工业互联网导论》444 题题库助手和超星学习通 DS4.1 满分助手。
 - **轻量版**：`icve_userscript.user.js`，只负责智慧职教 `zjy2.icve.com.cn` 的 444 题题库助手。
 
 两个版本里的智慧职教题库相同，均内置《工业互联网导论》复习题与作业题，去重后共 **444 题**。
 
-## OCS 融合版（v5.11.0.1）
+## 宇宙超级无敌答题助手（v5.11.0.2）
 
-`ocs_enhanced.user.js` 的特点：
+`ocs_enhanced.user.js` 以 OCS 5.11.0 为底包，特点：
 
 - **完整保留 OCS 5.11.0 主体功能**：支持超星学习通、智慧树、职教云、智慧职教、中国大学 MOOC 等 OCS 支持的平台。
 - **加入智慧职教 SPOC 题库助手（v1.2.0）**：444 题、自适应题目与选项乱序、按作业答案版本匹配、抓详情页答案、导入导出题库。
 - **加入超星作业满分助手（DS4.1，v0.2.4）**：调用答题服务作答 → 自动提交 → 读取分数 → 未满分抓错题/正确答案并重做，循环直到满分；考试默认只填不交。
 - **冲突保护**：只让对应模块在各自站点运行；未填写答题服务时不会自动作答或提交；超星模块的学习通域名保护避免污染其他 OCS 支持站点。
 
-### 安装融合版
+### 安装宇宙超级无敌答题助手
 
 在 Edge 中安装 ScriptCat 后，打开：
 
@@ -28,16 +28,17 @@ https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/ocs_enhan
 
 ScriptCat 自动弹出安装页，点右上角 **安装** 即可。安装页也提供按钮：**https://cjzwxl.me/icve-bank-helper/**。
 
-### 融合版使用注意
+### 使用注意
 
-1. **先禁用旧脚本**：如果 ScriptCat 里还装着旧 OCS、旧的「超星作业满分助手」或旧的 `icve` 题库助手，安装融合版后请禁用/删除它们，避免两个面板、重复作答或重复提交。
+1. **先禁用旧脚本**：如果 ScriptCat 里还装着旧 OCS、旧的「超星作业满分助手」或旧的 `icve` 题库助手，安装新脚本后请禁用/删除它们，避免两个面板、重复作答或重复提交。
 2. **超星满分助手需要配置答题服务**：打开超星页面后，在「超星满分助手」面板点 **⚙ 设置**，填写你自己的 **答题服务** 地址和 **Token**，再保存。原 4.1 脚本里硬编码的服务地址与 Token 没有写入公开仓库；未填写时自动作答和自动提交会被阻止。
 3. **不要同时开两个自动答题**：OCS 自身的「自动答题」和超星满分助手都可能自动填答/提交，建议只启用其中一个。
-4. **来源说明**：融合版包含 OCS 5.11.0（MIT，Copyright (c) 2022 enncy）。原始许可证与来源见 [`vendor/ocs/LICENSE`](vendor/ocs/LICENSE) 和 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
+4. **来源说明**：本脚本包含 OCS 5.11.0（MIT，Copyright (c) 2022 enncy）。原始许可证与来源见 [`vendor/ocs/LICENSE`](vendor/ocs/LICENSE) 和 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
 
 ## 更新记录
 
-- **融合版 5.11.0.1**：加入 OCS 5.11.0 融合版（`ocs_enhanced.user.js`），整合 444 题智慧职教题库与超星 DS4.1 满分助手；新增构建/校验脚本，并把 4.1 脚本中的服务地址与 Token 改为面板配置。
+- **5.11.0.2**：正式更名为「宇宙超级无敌答题助手」，同步更新脚本名、OCS 面板标题与安装页。
+- **5.11.0.1**：加入 OCS 5.11.0 融合版（`ocs_enhanced.user.js`），整合 444 题智慧职教题库与超星 DS4.1 满分助手；新增构建/校验脚本，并把 4.1 脚本中的服务地址与 Token 改为面板配置。
 - **v1.2.0**：仓库加入用户脚本模板、用户脚本/Excel/CSV 构建脚本、校验脚本与 GitHub Actions；面板新增「清空附加」按钮。
 - **v1.1.2**：浏览器本地附加题库里与内置题库题干相同、答案相同的重复条目，在合并时自动忽略，不再重复计数；同时修正 TR_ 系列作业的名称识别。
 - 题库由 400 道复习题（去重）+ 本次新增 **44 道作业题**组成，共 **444 题**。
@@ -84,7 +85,7 @@ ScriptCat 自动弹出安装页，点右上角 **安装** 即可。安装页也�
 
 | 文件 | 说明 |
 |---|---|
-| `ocs_enhanced.user.js` | OCS 5.11.0 融合版（444 题题库 + 超星 DS4.1 满分助手），推荐 |
+| `ocs_enhanced.user.js` | 宇宙超级无敌答题助手（OCS 5.11.0 融合版；444 题题库 + 超星 DS4.1 满分助手），推荐 |
 | `icve_userscript.user.js` | 轻量版 v1.2.0（仅智慧职教 444 题题库助手） |
 | `icve_bank.xlsx` | Excel：全部去重 444 题、新增作业题 44 题、复习题原卷、来源统计、答案版本 |
 | `icve_bank.json` | 去重题库 JSON（含 `variants` 按作业答案版本） |
@@ -97,7 +98,7 @@ ScriptCat 自动弹出安装页，点右上角 **安装** 即可。安装页也�
 `icve_bank.json` 是题库数据源；修改后可以直接重建发布文件：
 
 ```bash
-# 1. 重建轻量版与融合版用户脚本
+# 1. 重建轻量版与宇宙超级无敌答题助手
 node src/build_userscript.js
 node src/build_combined.js
 

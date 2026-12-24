@@ -1,8 +1,8 @@
 // ==UserScript==
-// @name         OCS 增强版（智慧职教题库 + 超星满分助手）
+// @name         宇宙超级无敌答题助手
 // @namespace    https://github.com/Wangxiaolu0716/icve-bank-helper#ocs-enhanced
-// @version      5.11.0.1
-// @description  OCS 5.11.0 网课助手 + 智慧职教 SPOC 题库助手 v1.2.0（444 题、按作业答案版本） + 超星作业满分助手 v0.2.4（DS4.1，自动答·交·查分·重做；需在面板填写自己的答题服务和 Token）。
+// @version      5.11.0.2
+// @description  宇宙超级无敌答题助手：OCS 5.11.0 网课助手 + 智慧职教 SPOC 题库助手 v1.2.0（444 题、按作业答案版本） + 超星作业满分助手 v0.2.4（DS4.1，自动答·交·查分·重做；需在面板填写自己的答题服务和 Token）。
 // @author       enncy (OCS), @超级宅王小路 (智慧职教题库), local (超星满分助手)
 // @license      MIT
 // @match        *://*.zhihuishu.com/*
@@ -18502,7 +18502,7 @@ const infos = GM_info;
 			renderScript: RenderScript,
 			styles: [STYLE],
 			defaultPanelName: CommonProject.scripts.guide.namespace,
-			title: `${logoSvg} OCS <span style="font-size: 12px; color: #969696;">v${infos.script.version}</span>`,
+			title: `${logoSvg} 宇宙超级无敌答题助手 <span style="font-size: 12px; color: #969696;">v${infos.script.version} · OCS</span>`,
 			edgeIcon: logoSvg,
 			edgeIconVersion: infos.script.version
 		},

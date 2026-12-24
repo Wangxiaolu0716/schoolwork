@@ -56,11 +56,11 @@ if (!errors.length) {
   const ocsVersion = one(ocs.meta, 'version');
   const combinedVersion = one(combined.meta, 'version');
 
-  if (combinedVersion !== `${ocsVersion}.1`) {
-    fail(`combined 版本 ${combinedVersion} != OCS ${ocsVersion}.1`);
+  if (combinedVersion !== `${ocsVersion}.2`) {
+    fail(`combined 版本 ${combinedVersion} != OCS ${ocsVersion}.2`);
   }
-  if (!String(one(combined.meta, 'name') || '').includes('OCS 增强版')) {
-    fail('combined @name 缺少“OCS 增强版”');
+  if (one(combined.meta, 'name') !== '宇宙超级无敌答题助手') {
+    fail('combined @name 不是“宇宙超级无敌答题助手”');
   }
   if (one(combined.meta, 'license') !== 'MIT') fail('combined @license 不是 MIT');
   if (one(combined.meta, 'run-at') !== 'document-start') fail('combined @run-at 不是 document-start');
@@ -93,6 +93,9 @@ if (!errors.length) {
   }
 
   if (!combined.body.includes('const STYLE =')) fail('combined 里找不到 OCS 主体');
+  if (!combined.body.includes('宇宙超级无敌答题助手'))
+    fail('combined 面板标题没有替换为“宇宙超级无敌答题助手”');
+  if (combined.body.includes('title: `${logoSvg} OCS <span')) fail('combined 里仍残留旧 OCS 面板标题');
   if (!combined.body.includes('icveBankHelper.userBank.v1')) fail('combined 里找不到智慧职教题库模块');
   if (!combined.body.includes('cxfm_cfg_v1')) fail('combined 里找不到超星满分助手模块');
 

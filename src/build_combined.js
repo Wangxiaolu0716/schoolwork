@@ -63,7 +63,7 @@ const cx = splitUserscript(cxPath, 'cx');
 const ocsVersion = getOne(ocs.meta, 'version', 'OCS');
 const icveVersion = getOne(icve.meta, 'version', 'icve');
 const cxVersion = getOne(cx.meta, 'version', 'cx');
-const combinedVersion = `${ocsVersion}.1`;
+const combinedVersion = `${ocsVersion}.2`;
 
 // Keep OCS's grants, matches and connect targets, then add anything the
 // helper modules need. Drop @noframes because OCS needs to run in frames.
@@ -92,11 +92,11 @@ if (getOne(cx.meta, 'author', 'cx') !== 'local') {
 
 const lines = [];
 lines.push('// ==UserScript==');
-lines.push('// @name         OCS 增强版（智慧职教题库 + 超星满分助手）');
+lines.push('// @name         宇宙超级无敌答题助手');
 lines.push('// @namespace    https://github.com/Wangxiaolu0716/icve-bank-helper#ocs-enhanced');
 lines.push(`// @version      ${combinedVersion}`);
 lines.push(
-  `// @description  OCS ${ocsVersion} 网课助手 + 智慧职教 SPOC 题库助手 v${icveVersion}（444 题、按作业答案版本） + 超星作业满分助手 v${cxVersion}（DS4.1，自动答·交·查分·重做；需在面板填写自己的答题服务和 Token）。`
+  `// @description  宇宙超级无敌答题助手：OCS ${ocsVersion} 网课助手 + 智慧职教 SPOC 题库助手 v${icveVersion}（444 题、按作业答案版本） + 超星作业满分助手 v${cxVersion}（DS4.1，自动答·交·查分·重做；需在面板填写自己的答题服务和 Token）。`
 );
 lines.push('// @author       enncy (OCS), @超级宅王小路 (智慧职教题库), local (超星满分助手)');
 lines.push('// @license      MIT');
@@ -124,7 +124,15 @@ lines.push('// 许可证与来源详见 THIRD_PARTY_NOTICES.md 和 vendor/ocs/LI
 lines.push('// ---------------------------------------------------------------------------');
 lines.push('');
 
-const ocsBody = ocs.body.replace(/^\r?\n/, '');
+let ocsBody = ocs.body.replace(/^\r?\n/, '');
+const ocsTitleNeedle =
+  'title: `${logoSvg} OCS <span style="font-size: 12px; color: #969696;">v${infos.script.version}</span>`';
+const ocsTitleReplacement =
+  'title: `${logoSvg} 宇宙超级无敌答题助手 <span style="font-size: 12px; color: #969696;">v${infos.script.version} · OCS</span>`';
+if (ocsBody.split(ocsTitleNeedle).length !== 2) {
+  throw new Error('OCS 面板标题与预期不一致，无法替换为“宇宙超级无敌答题助手”');
+}
+ocsBody = ocsBody.replace(ocsTitleNeedle, () => ocsTitleReplacement);
 const icveBody = icve.body.replace(/^\r?\n/, '');
 const cxBody = cx.body.replace(/^\r?\n/, '');
 
