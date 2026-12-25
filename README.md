@@ -1,6 +1,6 @@
 # 宇宙超级无敌答题助手
 
-[![Validate](https://github.com/Wangxiaolu0716/icve-bank-helper/actions/workflows/validate.yml/badge.svg)](https://github.com/Wangxiaolu0716/icve-bank-helper/actions/workflows/validate.yml)
+[![Validate](https://github.com/Wangxiaolu0716/schoolwork/actions/workflows/validate.yml/badge.svg)](https://github.com/Wangxiaolu0716/schoolwork/actions/workflows/validate.yml)
 
 作者：[@超级宅王小路](https://github.com/Wangxiaolu0716)
 
@@ -11,12 +11,12 @@
 
 两个版本里的智慧职教题库相同，均内置《工业互联网导论》复习题与作业题，去重后共 **444 题**。
 
-## 宇宙超级无敌答题助手（v5.12.0）
+## 宇宙超级无敌答题助手（v5.12.1）
 
 `ocs_enhanced.user.js` 以 OCS 5.11.0 为底包，特点：
 
 - **完整保留 OCS 5.11.0 主体功能**：支持超星学习通、智慧树、职教云、智慧职教、中国大学 MOOC 等 OCS 支持的平台。
-- **加入智慧职教 SPOC 题库助手（v1.2.0）**：444 题、自适应题目与选项乱序、按作业答案版本匹配、抓详情页答案、导入导出题库。
+- **加入智慧职教 SPOC 题库助手（v1.2.1）**：444 题、自适应题目与选项乱序、按作业答案版本匹配、抓详情页答案、导入导出题库。
 - **加入超星作业满分助手（DS4.1，v0.2.4）**：调用答题服务作答 → 自动提交 → 读取分数 → 未满分抓错题/正确答案并重做，循环直到满分；考试默认只填不交。
 - **冲突保护**：只让对应模块在各自站点运行；未填写答题服务时不会自动作答或提交；超星模块的学习通域名保护避免污染其他 OCS 支持站点。
 
@@ -24,9 +24,9 @@
 
 在 Edge 中安装 ScriptCat 后，打开：
 
-https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/ocs_enhanced.user.js
+https://raw.githubusercontent.com/Wangxiaolu0716/schoolwork/main/ocs_enhanced.user.js
 
-ScriptCat 自动弹出安装页，点右上角 **安装** 即可。安装页也提供按钮：**https://cjzwxl.me/icve-bank-helper/**。
+ScriptCat 自动弹出安装页，点右上角 **安装** 即可。安装页也提供按钮：**https://cjzwxl.me/schoolwork/**。
 
 ### 使用注意
 
@@ -37,6 +37,7 @@ ScriptCat 自动弹出安装页，点右上角 **安装** 即可。安装页也�
 
 ## 更新记录
 
+- **5.12.1**：仓库更名为 `schoolwork`，安装页缩短为 **https://cjzwxl.me/schoolwork/**；同步更新所有脚本的更新/下载/仓库链接，轻量版升至 v1.2.1。
 - **5.12.0**：将版本号改为合法的三段式 semver（修复 5.11.0.2 的四段式版本提示）；正式更名为「宇宙超级无敌答题助手」，同步更新脚本名、OCS 面板标题、README 与安装页。首版包含 OCS 5.11.0、444 题智慧职教题库、超星 DS4.1 满分助手及配置保护。
 - **v1.2.0**：仓库加入用户脚本模板、用户脚本/Excel/CSV 构建脚本、校验脚本与 GitHub Actions；面板新增「清空附加」按钮。
 - **v1.1.2**：浏览器本地附加题库里与内置题库题干相同、答案相同的重复条目，在合并时自动忽略，不再重复计数；同时修正 TR_ 系列作业的名称识别。
@@ -59,12 +60,12 @@ ScriptCat 自动弹出安装页，点右上角 **安装** 即可。安装页也�
 
 ## 安装轻量版
 
-在线安装页：**https://cjzwxl.me/icve-bank-helper/**
+在线安装页：**https://cjzwxl.me/schoolwork/**
 
 1. 在 Edge 扩展商店安装 **ScriptCat**（脚本猫）。
 2. 打开用户脚本地址：
 
-   https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_userscript.user.js
+   https://raw.githubusercontent.com/Wangxiaolu0716/schoolwork/main/icve_userscript.user.js
 
    ScriptCat 会自动弹出安装页，点右上角 **安装**。
 3. 打开智慧职教学习空间（`https://zjy2.icve.com.cn/study/`），页面右上角会出现「智慧职教题库助手」面板。
@@ -85,7 +86,7 @@ ScriptCat 自动弹出安装页，点右上角 **安装** 即可。安装页也�
 | 文件 | 说明 |
 |---|---|
 | `ocs_enhanced.user.js` | 宇宙超级无敌答题助手（OCS 5.11.0 融合版；444 题题库 + 超星 DS4.1 满分助手），推荐 |
-| `icve_userscript.user.js` | 轻量版 v1.2.0（仅智慧职教 444 题题库助手） |
+| `icve_userscript.user.js` | 轻量版 v1.2.1（仅智慧职教 444 题题库助手） |
 | `icve_bank.xlsx` | Excel：全部去重 444 题、新增作业题 44 题、复习题原卷、来源统计、答案版本 |
 | `icve_bank.json` | 去重题库 JSON（含 `variants` 按作业答案版本） |
 | `icve_bank.csv` | 去重题库 CSV（444 题） |

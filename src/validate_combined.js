@@ -66,7 +66,7 @@ if (!errors.length) {
   if (one(combined.meta, 'run-at') !== 'document-start') fail('combined @run-at 不是 document-start');
   if (values(combined.meta, 'noframes').length) fail('combined 不能带 @noframes（会破坏 OCS 的 iframe 功能）');
 
-  const expectedUpdate = 'https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/ocs_enhanced.user.js';
+  const expectedUpdate = 'https://raw.githubusercontent.com/Wangxiaolu0716/schoolwork/main/ocs_enhanced.user.js';
   if (one(combined.meta, 'updateURL') !== expectedUpdate) fail('combined @updateURL 异常');
   if (one(combined.meta, 'downloadURL') !== expectedUpdate) fail('combined @downloadURL 异常');
 

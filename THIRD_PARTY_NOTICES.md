@@ -14,7 +14,7 @@
 ## 智慧职教 SPOC 题库助手
 
 - 作者：Wangxiaolu0716（[@超级宅王小路](https://github.com/Wangxiaolu0716)）
-- 来源：本仓库 [`icve_userscript.user.js`](icve_userscript.user.js)（v1.2.0）
+- 来源：本仓库 [`icve_userscript.user.js`](icve_userscript.user.js)（v1.2.1）
 - 说明：包含《工业互联网导论》444 题题库、按作业答案版本匹配、页面自动填答、抓答案和题库导入导出。
 
 ## 超星作业满分助手（DS4.1 自动答·交·查分·重做）

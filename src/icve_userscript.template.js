@@ -1,14 +1,14 @@
 // ==UserScript==
 // @name         智慧职教 SPOC 题库助手（诊断 / 自动作答 / 抓答案）
 // @namespace    local.icve.bank.helper
-// @version      1.2.0
+// @version      1.2.1
 // @description  智慧职教 zjy2.icve.com.cn：诊断当前页面、按内置/导入题库自动填答（自适应题目与选项乱序、按作业答案版本）、抓取详情页官方正确答案、导入导出题库 JSON。
 // @author       @超级宅王小路
 // @match        https://zjy2.icve.com.cn/study/*
-// @homepageURL  https://github.com/Wangxiaolu0716/icve-bank-helper
-// @supportURL   https://github.com/Wangxiaolu0716/icve-bank-helper/issues
-// @updateURL    https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_userscript.user.js
-// @downloadURL  https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/icve_userscript.user.js
+// @homepageURL  https://github.com/Wangxiaolu0716/schoolwork
+// @supportURL   https://github.com/Wangxiaolu0716/schoolwork/issues
+// @updateURL    https://raw.githubusercontent.com/Wangxiaolu0716/schoolwork/main/icve_userscript.user.js
+// @downloadURL  https://raw.githubusercontent.com/Wangxiaolu0716/schoolwork/main/icve_userscript.user.js
 // @grant        GM_setClipboard
 // @grant        GM_addStyle
 // @run-at       document-idle
@@ -19,7 +19,7 @@
   'use strict';
   if (window.top !== window) return;
 
-  const VERSION = '1.2.0';
+  const VERSION = '1.2.1';
   const PANEL_ID = 'ibh-panel';
   const USER_BANK_KEY = 'icveBankHelper.userBank.v1';
   const POS_KEY = 'icveBankHelper.panelPos.v1';

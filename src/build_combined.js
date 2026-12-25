@@ -64,7 +64,7 @@ const ocsVersion = getOne(ocs.meta, 'version', 'OCS');
 const icveVersion = getOne(icve.meta, 'version', 'icve');
 const cxVersion = getOne(cx.meta, 'version', 'cx');
 // ScriptCat requires semantic versioning: MAJOR.MINOR.PATCH (three numeric parts).
-const combinedVersion = '5.12.0';
+const combinedVersion = '5.12.1';
 
 // Keep OCS's grants, matches and connect targets, then add anything the
 // helper modules need. Drop @noframes because OCS needs to run in frames.
@@ -94,6 +94,8 @@ if (getOne(cx.meta, 'author', 'cx') !== 'local') {
 const lines = [];
 lines.push('// ==UserScript==');
 lines.push('// @name         宇宙超级无敌答题助手');
+// Deliberately keep the original namespace so ScriptCat sees this as the
+// same userscript for update purposes after the repository rename.
 lines.push('// @namespace    https://github.com/Wangxiaolu0716/icve-bank-helper#ocs-enhanced');
 lines.push(`// @version      ${combinedVersion}`);
 lines.push(
@@ -105,20 +107,20 @@ for (const item of matches) lines.push(`// @match        ${item}`);
 for (const item of grants) lines.push(`// @grant        ${item}`);
 for (const item of connects) lines.push(`// @connect      ${item}`);
 lines.push('// @run-at       document-start');
-lines.push('// @homepage     https://github.com/Wangxiaolu0716/icve-bank-helper');
-lines.push('// @supportURL   https://github.com/Wangxiaolu0716/icve-bank-helper/issues');
+lines.push('// @homepage     https://github.com/Wangxiaolu0716/schoolwork');
+lines.push('// @supportURL   https://github.com/Wangxiaolu0716/schoolwork/issues');
 lines.push('// @source       https://github.com/ocsjs/ocsjs');
-lines.push('// @source       https://github.com/Wangxiaolu0716/icve-bank-helper');
+lines.push('// @source       https://github.com/Wangxiaolu0716/schoolwork');
 lines.push('// @icon         https://cdn.ocsjs.com/logo.png');
 lines.push('// @antifeature  payment');
-lines.push('// @updateURL    https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/ocs_enhanced.user.js');
-lines.push('// @downloadURL  https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/ocs_enhanced.user.js');
+lines.push('// @updateURL    https://raw.githubusercontent.com/Wangxiaolu0716/schoolwork/main/ocs_enhanced.user.js');
+lines.push('// @downloadURL  https://raw.githubusercontent.com/Wangxiaolu0716/schoolwork/main/ocs_enhanced.user.js');
 lines.push('// ==/UserScript==');
 lines.push('');
 lines.push('// ---------------------------------------------------------------------------');
 lines.push(`// 融合脚本组成：`);
 lines.push(`//   1. OCS ${ocsVersion} — Copyright (c) 2022 enncy — MIT — https://github.com/ocsjs/ocsjs`);
-lines.push(`//   2. 智慧职教 SPOC 题库助手 v${icveVersion} — https://github.com/Wangxiaolu0716/icve-bank-helper`);
+lines.push(`//   2. 智慧职教 SPOC 题库助手 v${icveVersion} — https://github.com/Wangxiaolu0716/schoolwork`);
 lines.push(`//   3. 超星作业满分助手（DS4.1）v${cxVersion} — 改编自本地 ScriptCat 脚本（作者 local）`);
 lines.push('//   4. 组合与适配 — Wangxiaolu0716 — MIT');
 lines.push('// 许可证与来源详见 THIRD_PARTY_NOTICES.md 和 vendor/ocs/LICENSE。');

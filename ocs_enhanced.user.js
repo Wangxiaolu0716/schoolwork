@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         宇宙超级无敌答题助手
 // @namespace    https://github.com/Wangxiaolu0716/icve-bank-helper#ocs-enhanced
-// @version      5.12.0
-// @description  宇宙超级无敌答题助手：OCS 5.11.0 网课助手 + 智慧职教 SPOC 题库助手 v1.2.0（444 题、按作业答案版本） + 超星作业满分助手 v0.2.4（DS4.1，自动答·交·查分·重做；需在面板填写自己的答题服务和 Token）。
+// @version      5.12.1
+// @description  宇宙超级无敌答题助手：OCS 5.11.0 网课助手 + 智慧职教 SPOC 题库助手 v1.2.1（444 题、按作业答案版本） + 超星作业满分助手 v0.2.4（DS4.1，自动答·交·查分·重做；需在面板填写自己的答题服务和 Token）。
 // @author       enncy (OCS), @超级宅王小路 (智慧职教题库), local (超星满分助手)
 // @license      MIT
 // @match        *://*.zhihuishu.com/*
@@ -70,20 +70,20 @@
 // @connect      aliyuncs.com
 // @connect      *
 // @run-at       document-start
-// @homepage     https://github.com/Wangxiaolu0716/icve-bank-helper
-// @supportURL   https://github.com/Wangxiaolu0716/icve-bank-helper/issues
+// @homepage     https://github.com/Wangxiaolu0716/schoolwork
+// @supportURL   https://github.com/Wangxiaolu0716/schoolwork/issues
 // @source       https://github.com/ocsjs/ocsjs
-// @source       https://github.com/Wangxiaolu0716/icve-bank-helper
+// @source       https://github.com/Wangxiaolu0716/schoolwork
 // @icon         https://cdn.ocsjs.com/logo.png
 // @antifeature  payment
-// @updateURL    https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/ocs_enhanced.user.js
-// @downloadURL  https://raw.githubusercontent.com/Wangxiaolu0716/icve-bank-helper/main/ocs_enhanced.user.js
+// @updateURL    https://raw.githubusercontent.com/Wangxiaolu0716/schoolwork/main/ocs_enhanced.user.js
+// @downloadURL  https://raw.githubusercontent.com/Wangxiaolu0716/schoolwork/main/ocs_enhanced.user.js
 // ==/UserScript==
 
 // ---------------------------------------------------------------------------
 // 融合脚本组成：
 //   1. OCS 5.11.0 — Copyright (c) 2022 enncy — MIT — https://github.com/ocsjs/ocsjs
-//   2. 智慧职教 SPOC 题库助手 v1.2.0 — https://github.com/Wangxiaolu0716/icve-bank-helper
+//   2. 智慧职教 SPOC 题库助手 v1.2.1 — https://github.com/Wangxiaolu0716/schoolwork
 //   3. 超星作业满分助手（DS4.1）v0.2.4 — 改编自本地 ScriptCat 脚本（作者 local）
 //   4. 组合与适配 — Wangxiaolu0716 — MIT
 // 许可证与来源详见 THIRD_PARTY_NOTICES.md 和 vendor/ocs/LICENSE。
@@ -18518,7 +18518,7 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
   'use strict';
   if (window.top !== window) return;
 
-  const VERSION = '1.2.0';
+  const VERSION = '1.2.1';
   const PANEL_ID = 'ibh-panel';
   const USER_BANK_KEY = 'icveBankHelper.userBank.v1';
   const POS_KEY = 'icveBankHelper.panelPos.v1';
