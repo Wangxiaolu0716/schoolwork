@@ -106,12 +106,22 @@ if (!errors.length) {
   if (!combined.body.includes('https://github.com/ocsjs/ocsjs')) fail('combined 缺少 OCS 源仓库链接');
 
   const pluginText = read(pluginFile);
+  if (!/^\d+\.\d+\.\d+$/.test(String(one(plugin.meta, 'version') || ''))) {
+    fail('4.1 插件 @version 不是合法的三段式 semver');
+  }
   const endpointDefault = pluginText.match(/const CFG_DEFAULT = \{[\s\S]*?endpoint:\s*"([^"]*)"/);
   const tokenDefault = pluginText.match(/const CFG_DEFAULT = \{[\s\S]*?token:\s*"([^"]*)"/);
   if (!endpointDefault || endpointDefault[1].trim()) fail('4.1 插件默认 config 仍包含硬编码答题服务地址');
   if (!tokenDefault || tokenDefault[1].trim()) fail('4.1 插件默认 config 仍包含硬编码 Token');
   if (!pluginText.includes('请先在设置里填写答题服务地址和 Token')) fail('4.1 插件缺少未配置服务时的保护');
   if (/^\/\/ @connect\s+121\.43\.151\.118/m.test(pluginText)) fail('4.1 插件仍包含旧的答题服务 IP 限制');
+  if (!pluginText.includes('fillFast: true')) fail('4.1 插件缺少极速填充默认开关');
+  if (!pluginText.includes('autoNextWork: true')) fail('4.1 插件缺少自动下一份默认开关');
+  if (!pluginText.includes('async function applyQuestionPlan')) fail('4.1 插件缺少批量填涂入口');
+  if (!pluginText.includes('id="cxfm-c-fast"') || !pluginText.includes('id="cxfm-c-next"')) {
+    fail('4.1 插件设置面板缺少极速填充/自动下一份开关');
+  }
+  if (!pluginText.includes('x-token-remaining')) fail('4.1 插件缺少 Token 剩余额度显示解析');
 
   if (errors.length) {
     console.log(`FAIL: ${errors.length} error(s)`);

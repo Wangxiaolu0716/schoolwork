@@ -42,6 +42,14 @@ jobs:
       - name: Validate combined userscript
         run: node src/validate_combined.js
 
+      - name: Check token gateway syntax
+        run: |
+          node --check server/token-gateway/server.js
+          node --check server/token-gateway/smoke-test.js
+
+      - name: Smoke test token gateway
+        run: node server/token-gateway/smoke-test.js
+
       - name: Rebuild Excel/CSV
         run: python3 src/build_release_files.py
 

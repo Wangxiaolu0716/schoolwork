@@ -4,3 +4,5 @@ __pycache__/
 *.local.js
 *.local.json
 *.local.user.js
+server/token-gateway/data.json
+server/token-gateway/*.tmp-*

@@ -74,9 +74,9 @@
 </head>
 <body>
 <main class="wrap">
-  <span class="eyebrow">Edge · ScriptCat 用户脚本 · 宇宙超级无敌答题助手 · OCS 5.11.0</span>
+  <span class="eyebrow">Edge · ScriptCat 用户脚本 · 宇宙超级无敌答题助手 v5.13.0 · OCS 5.11.0</span>
   <h1>宇宙超级无敌答题助手</h1>
-  <p class="sub">以 OCS 5.11.0 为底包的宇宙超级无敌答题助手，加入《工业互联网导论》444 题题库、按作业答案版本、超星学习通 DS4.1 满分助手；同时保留轻量版 444 题题库脚本。</p>
+  <p class="sub">以 OCS 5.11.0 为底包的宇宙超级无敌答题助手，加入《工业互联网导论》444 题题库、按作业答案版本、超星学习通 DS4.1 满分助手（⚡ 极速批量覆盖、自动连续下一份）；同时保留轻量版 444 题题库脚本。</p>
 
   <div class="actions">
     <a class="btn primary" href="https://raw.githubusercontent.com/Wangxiaolu0716/schoolwork/main/ocs_enhanced.user.js">安装宇宙超级无敌答题助手</a>
@@ -92,6 +92,7 @@
       <li>在 ScriptCat 中安装 <strong>宇宙超级无敌答题助手</strong>。</li>
       <li>「超星作业满分助手」首次使用前，打开学习通答题页，在面板点 <strong>设置</strong>，填写自己的<strong>答题服务</strong>与 <strong>Token</strong> 并保存。</li>
       <li>不要同时开启 OCS 自带的自动答题和超星满分助手的自动答题。</li>
+      <li>超星面板「设置」里可切换 <strong>⚡ 极速批量覆盖</strong> 与 <strong>满分后自动下一份</strong>；自动下一份需要同时开启「打开页面自动运行」和「满分后返回作业列表」。</li>
       <li>OCS 5.11.0 部分原样保留，MIT 许可证与来源见仓库 <code>vendor/ocs/</code> 与 <code>THIRD_PARTY_NOTICES.md</code>。</li>
     </ul>
   </section>
@@ -110,6 +111,9 @@
     <div class="grid">
       <div class="feat"><h3>OCS 5.11.0 全功能</h3><p>保留 OCS 原有的多平台课程学习、任务和作业能力，可直接使用。</p></div>
       <div class="feat"><h3>超星 DS4.1 满分助手</h3><p>接入自己的答题服务，自动作答、提交、读分，未满分抓错题并重做，循环直到满分。</p></div>
+      <div class="feat"><h3>⚡ 极速批量覆盖</h3><p>答案检索完成后并行填涂全部题目，通常 1 秒左右完成；失败自动回退安全重试，可在设置切换。</p></div>
+      <div class="feat"><h3>自动连续下一份</h3><p>满分返回列表后，自动点进下一份未完成作业并接着作答，支持在设置里关闭。</p></div>
+      <div class="feat"><h3>可选 Token 配额网关</h3><p>需要给多人发有限次 Token 时，可部署仓库里的零依赖网关，按 Token 限制次数、有效期与停用。</p></div>
       <div class="feat"><h3>模块隔离与保护</h3><p>智慧职教和超星模块只在各自站点启动；未配置答题服务时不会自动作答或提交。</p></div>
       <div class="feat"><h3>文字匹配，乱序无忧</h3><p>先按题目 ID，再按题干文字匹配；答案按正确选项文字匹配当前选项，不看 A/B/C/D 顺序。</p></div>
       <div class="feat"><h3>按作业匹配答案版本</h3><p>同一题干在不同作业中答案不一致时，按当前作业 ID 匹配对应答案版本。</p></div>

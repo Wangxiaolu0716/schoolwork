@@ -20,7 +20,7 @@
 ## 超星作业满分助手（DS4.1 自动答·交·查分·重做）
 
 - 原始来源：用户本地 ScriptCat 脚本 v0.2.4，作者署名 `local`
-- 适配版本：[`plugins/cx_fullmark.user.js`](plugins/cx_fullmark.user.js)
+- 适配版本：[`plugins/cx_fullmark.user.js`](plugins/cx_fullmark.user.js)（v0.3.0）
 - 说明：保留原脚本的 DS4.1 答题服务调用、自动提交、读分、错题/正确答案抓取和循环重做逻辑；集成时增加了学习通域名保护、去除硬编码的答题服务地址与 Token，并在未配置服务时禁止自动作答和自动提交。
 
 ## 许可

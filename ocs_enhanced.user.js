@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         宇宙超级无敌答题助手
 // @namespace    https://github.com/Wangxiaolu0716/icve-bank-helper#ocs-enhanced
-// @version      5.12.1
-// @description  宇宙超级无敌答题助手：OCS 5.11.0 网课助手 + 智慧职教 SPOC 题库助手 v1.2.1（444 题、按作业答案版本） + 超星作业满分助手 v0.2.4（DS4.1，自动答·交·查分·重做；需在面板填写自己的答题服务和 Token）。
+// @version      5.13.0
+// @description  宇宙超级无敌答题助手：OCS 5.11.0 网课助手 + 智慧职教 SPOC 题库助手 v1.2.1（444 题、按作业答案版本） + 超星作业满分助手 v0.3.0（DS4.1，自动答·交·查分·重做；需在面板填写自己的答题服务和 Token）。
 // @author       enncy (OCS), @超级宅王小路 (智慧职教题库), local (超星满分助手)
 // @license      MIT
 // @match        *://*.zhihuishu.com/*
@@ -84,7 +84,7 @@
 // 融合脚本组成：
 //   1. OCS 5.11.0 — Copyright (c) 2022 enncy — MIT — https://github.com/ocsjs/ocsjs
 //   2. 智慧职教 SPOC 题库助手 v1.2.1 — https://github.com/Wangxiaolu0716/schoolwork
-//   3. 超星作业满分助手（DS4.1）v0.2.4 — 改编自本地 ScriptCat 脚本（作者 local）
+//   3. 超星作业满分助手（DS4.1）v0.3.0 — 改编自本地 ScriptCat 脚本（作者 local）
 //   4. 组合与适配 — Wangxiaolu0716 — MIT
 // 许可证与来源详见 THIRD_PARTY_NOTICES.md 和 vendor/ocs/LICENSE。
 // ---------------------------------------------------------------------------
@@ -19640,7 +19640,7 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
 
   if (!/(^|\.)chaoxing\.(com|cn)$/i.test(location.hostname)) return;
 
-  const VERSION = "0.2.4";
+  const VERSION = "0.3.0";
   const CFG_KEY = "cxfm_cfg_v1";
   const STATE_PREFIX = "cxfm_work_v1_";
   const LAST_WORK_KEY = "cxfm_last_work_v1";
@@ -19658,7 +19658,9 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
     targetScore: 100,
     delayMs: 180,
     prefetchConcurrency: 4,
+    fillFast: true,
     autoBackToList: true,
+    autoNextWork: true,
     fillOnly: false,
     allowPartialSubmit: true,
   };
@@ -20201,14 +20203,14 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
     return list;
   }
 
-  async function setOptionState(opt, want) {
+  async function setOptionState(opt, want, fast) {
     if (isOptionSelected(opt) === want) return true;
     var targets = optionClickTargets(opt);
     for (var i = 0; i < targets.length; i++) {
       try {
         targets[i].click();
       } catch (e) {}
-      await sleep(120);
+      await sleep(fast ? 60 : 120);
       if (isOptionSelected(opt) === want) return true;
     }
     // 点击被拦截时的兜底
@@ -20413,7 +20415,7 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
    * 把文本答案写进题目的作答区：优先 UEditor（超星填空题/简答题），其次普通输入框/contenteditable。
    * 返回 { ok, error }
    */
-  async function fillTextQuestion(q, text) {
+  async function fillTextQuestion(q, text, fast) {
     var parts = splitAnswerParts(text);
     var i;
     if (q.editors && q.editors.length) {
@@ -20427,7 +20429,7 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
         var ok = false;
         for (var attempt = 0; attempt < 3 && !ok; attempt++) {
           ok = setUEditor(id, html);
-          if (!ok) await sleep(350);
+          if (!ok) await sleep(fast ? 150 : 350);
         }
         if (!ok) {
           // 兜底：直接写隐藏 textarea（部分页面保存时会读取它）
@@ -20472,6 +20474,7 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
           data: JSON.stringify(payload),
           timeout: 60000,
           onload: function (res) {
+            updateQuotaFromResponse(res);
             try {
               var j = JSON.parse(res.responseText);
               if (j && j.code === 1 && Array.isArray(j.answers) && j.answers.length) resolve({ ok: true, data: j });
@@ -20493,7 +20496,7 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
   /* 填答                                                                 */
   /* ================================================================== */
 
-  async function applyChoice(q, indices) {
+  async function applyChoice(q, indices, fast) {
     var want = {};
     indices.forEach(function (i) { want[i] = true; });
     var multi = q.type === "multiple";
@@ -20501,12 +20504,12 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
     if (multi) {
       for (i = 0; i < q.options.length; i++) {
         if (!want[i] && isOptionSelected(q.options[i])) {
-          await setOptionState(q.options[i], false);
+          await setOptionState(q.options[i], false, fast);
         }
       }
     }
     for (i = 0; i < indices.length; i++) {
-      var ok = await setOptionState(q.options[indices[i]], true);
+      var ok = await setOptionState(q.options[indices[i]], true, fast);
       if (!ok) return { ok: false, error: "点击选项未生效" };
     }
     for (i = 0; i < q.options.length; i++) {
@@ -20555,6 +20558,11 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
     }
     var m = mapAnswerToOptions(q.options, ans.answer);
     return m && m.length ? { targetIndices: m, source: "AI" } : null;
+  }
+
+  async function applyQuestionPlan(q, plan, fast) {
+    if (q.options.length) return await applyChoice(q, plan.targetIndices, fast);
+    return await fillTextQuestion(q, plan.rawAnswer, fast);
   }
 
   async function runWorkPage(kind, force) {
@@ -20641,48 +20649,119 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
       log("答案预取完成（" + ((Date.now() - tStart) / 1000).toFixed(1) + "s），开始填涂…");
     }
 
-    // ===== 2) 顺序填涂（只做点击/输入/回读，很快）=====
+    // ===== 2) 填涂：极速批量覆盖（可回退安全重试）或逐题安全填充 =====
     var failed = [];
     var done = 0;
-    for (var i = 0; i < questions.length; i++) {
-      if (STOP) {
-        log("已手动停止");
-        return;
-      }
-      var q = questions[i];
-      var label = "第" + (i + 1) + "题";
-      if (!q.title) {
-        failed.push(label + "：题干为空");
-        log(label + " 题干为空，跳过");
-        continue;
-      }
-      var plan = resolved[i];
-      if (!plan) {
-        failed.push(label + "：没有可用答案");
-        log(label + " 无可用答案，未作答");
-        continue;
-      }
-      if (q.options.length) {
-        var applied = await applyChoice(q, plan.targetIndices);
-        if (!applied.ok) {
-          failed.push(label + "：" + applied.error);
-          log(label + " 作答失败：" + applied.error);
-          continue;
-        }
-      } else {
-        var appliedText = await fillTextQuestion(q, plan.rawAnswer);
-        if (!appliedText.ok) {
-          failed.push(label + "：" + (appliedText.error || "文本题填写失败"));
-          log(label + " 文本题填写失败：" + (appliedText.error || "未生效") + "（题型：" + q.type + "）");
-          continue;
-        }
-      }
-      done++;
-      log(label + " 已作答(" + plan.source + ")" + (q.options.length ? " [" + plan.targetIndices.map(function (x) { return letterAt(x); }).join("") + "]" : " " + String(plan.rawAnswer).slice(0, 16)));
-      if (i < questions.length - 1) await sleep(rand(Math.round(cfg.delayMs * 0.6), Math.round(cfg.delayMs * 1.3)));
-    }
+    var fastFill = cfg.fillFast !== false;
+    log("填涂模式：" + (fastFill ? "⚡ 极速批量覆盖（失败自动回退安全重试）" : "逐题安全填充"));
 
-    log("作答完成：" + done + "/" + questions.length + "，总用时 " + ((Date.now() - tStart) / 1000).toFixed(1) + "s" + (failed.length ? "，失败 " + failed.length + " 题" : ""));
+    if (fastFill) {
+      var fastStart = Date.now();
+      var pending = [];
+      for (var fi = 0; fi < questions.length; fi++) {
+        var fq = questions[fi];
+        var flabel = "第" + (fi + 1) + "题";
+        if (!fq.title) {
+          failed.push(flabel + "：题干为空");
+          continue;
+        }
+        if (!resolved[fi]) {
+          failed.push(flabel + "：没有可用答案");
+          continue;
+        }
+        pending.push({ q: fq, plan: resolved[fi], label: flabel });
+      }
+
+      if (pending.length) {
+        log("⚡ 并行覆盖 " + pending.length + " 题…");
+        var outcomes = await Promise.all(pending.map(async function (item) {
+          if (STOP) return { item: item, cancelled: true };
+          try {
+            var fastResult = await applyQuestionPlan(item.q, item.plan, true);
+            return { item: item, result: fastResult };
+          } catch (err) {
+            return { item: item, result: { ok: false, error: String((err && err.message) || err) } };
+          }
+        }));
+        if (STOP) {
+          log("已手动停止");
+          return;
+        }
+
+        var retry = [];
+        for (var oi = 0; oi < outcomes.length; oi++) {
+          if (outcomes[oi].cancelled) continue;
+          if (outcomes[oi].result && outcomes[oi].result.ok) done++;
+          else retry.push(outcomes[oi]);
+        }
+        if (retry.length) {
+          log("⚡ 快速覆盖有 " + retry.length + " 题未生效，自动回退逐题安全重试…");
+          for (var ri = 0; ri < retry.length; ri++) {
+            if (STOP) {
+              log("已手动停止");
+              return;
+            }
+            var rItem = retry[ri].item;
+            var safeResult;
+            try {
+              safeResult = await applyQuestionPlan(rItem.q, rItem.plan, false);
+            } catch (err2) {
+              safeResult = { ok: false, error: String((err2 && err2.message) || err2) };
+            }
+            if (safeResult && safeResult.ok) {
+              done++;
+              log(rItem.label + " 极速失败，已用安全模式补填");
+            } else {
+              var safeErr = (safeResult && safeResult.error) || "填写未生效";
+              failed.push(rItem.label + "：" + safeErr);
+              log(rItem.label + " 作答失败：" + safeErr);
+            }
+          }
+        }
+        log("⚡ 批量覆盖完成：" + done + "/" + questions.length + " 题，填涂耗时 " + ((Date.now() - fastStart) / 1000).toFixed(2) + "s" + (failed.length ? "，失败 " + failed.length + " 题" : ""));
+      } else {
+        log("⚡ 批量覆盖：没有可填题目（" + failed.length + " 题预处理失败）");
+      }
+    } else {
+      for (var i = 0; i < questions.length; i++) {
+        if (STOP) {
+          log("已手动停止");
+          return;
+        }
+        var q = questions[i];
+        var label = "第" + (i + 1) + "题";
+        if (!q.title) {
+          failed.push(label + "：题干为空");
+          log(label + " 题干为空，跳过");
+          continue;
+        }
+        var plan = resolved[i];
+        if (!plan) {
+          failed.push(label + "：没有可用答案");
+          log(label + " 无可用答案，未作答");
+          continue;
+        }
+        if (q.options.length) {
+          var applied = await applyChoice(q, plan.targetIndices, false);
+          if (!applied.ok) {
+            failed.push(label + "：" + applied.error);
+            log(label + " 作答失败：" + applied.error);
+            continue;
+          }
+        } else {
+          var appliedText = await fillTextQuestion(q, plan.rawAnswer, false);
+          if (!appliedText.ok) {
+            failed.push(label + "：" + (appliedText.error || "文本题填写失败"));
+            log(label + " 文本题填写失败：" + (appliedText.error || "未生效") + "（题型：" + q.type + "）");
+            continue;
+          }
+        }
+        done++;
+        log(label + " 已作答(" + plan.source + ")" + (q.options.length ? " [" + plan.targetIndices.map(function (x) { return letterAt(x); }).join("") + "]" : " " + String(plan.rawAnswer).slice(0, 16)));
+        if (i < questions.length - 1) await sleep(rand(Math.round(cfg.delayMs * 0.6), Math.round(cfg.delayMs * 1.3)));
+      }
+      log("作答完成：" + done + "/" + questions.length + "，总用时 " + ((Date.now() - tStart) / 1000).toFixed(1) + "s" + (failed.length ? "，失败 " + failed.length + " 题" : ""));
+    }
     if (failed.length) {
       if (!cfg.allowPartialSubmit) {
         log("存在未完成题目且未开启「有题失败也提交」，为防误交不自动提交");
@@ -21509,6 +21588,9 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
       var ct2 = textOf(ac);
       if (!ct2) continue;
       // 已满分的历史作业（或列表里显示 100 分 / 已完成的卡片）不再进入
+      if (ctx.justBack && LIST_DONE_RE.test(ct2) && !LIST_TODO_RE.test(ct2)) continue;
+      if (ctx.justBack && /(?:^|\D)100\s*分/.test(ct2) && !LIST_TODO_RE.test(ct2)) continue;
+      if (ctx.justBack && /待批阅/.test(ct2) && !LIST_TODO_RE.test(ct2)) continue;
       var isRecCard = hasRec && ((wid && (ct2.indexOf(wid) >= 0 || (function () { try { return String(ac.outerHTML || "").slice(0, 500).indexOf(wid) >= 0; } catch (e) { return false; } })())) || (title && ct2.indexOf(title) >= 0));
       if (hasRec && recDone && isRecCard) continue;
       var sc = 0;
@@ -21548,25 +21630,34 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
     } catch (e) {}
 
     // 策略 6：页面只有唯一的结果页链接
-    try {
-      var any = Array.prototype.slice.call(document.querySelectorAll("a[href*='selectWorkQuestionYiPiYue'], a[href*='mooc2/work/view']")).filter(function (el) { return isVisible(el) && !inPanel(el); });
-      if (any.length === 1) {
-        log("点击页面唯一的作业详情链接…");
-        clickEl(any[0]);
-        return true;
-      }
-    } catch (e) {}
+    // 从满分作业自动返回后，不点「唯一的详情链接」，否则可能反复点回刚做完的作业。
+    if (!ctx.justBack) {
+      try {
+        var any = Array.prototype.slice.call(document.querySelectorAll("a[href*='selectWorkQuestionYiPiYue'], a[href*='mooc2/work/view']")).filter(function (el) { return isVisible(el) && !inPanel(el); });
+        if (any.length === 1) {
+          log("点击页面唯一的作业详情链接…");
+          clickEl(any[0]);
+          return true;
+        }
+      } catch (e) {}
+    }
 
     return false;
   }
 
   async function runListPage() {
-    // 刚在满分后自动跳回列表：只停住一次，不再立刻自动点进（避免死循环）
+    // 刚在满分后自动跳回列表：开启自动下一份就继续找未完成作业；
+    // 否则保持原来的「停一次，让用户自己选」行为。
     var backFlag = gmGet(BACK_FLAG_KEY, null);
+    var justBack = false;
     if (backFlag && Date.now() - backFlag.ts < 25000) {
+      justBack = true;
       try { GM_deleteValue(BACK_FLAG_KEY); } catch (e) {}
-      log("已从满分作业返回作业列表（本份完成，等待你选择下一份）");
-      return;
+      if (!cfg.autoNextWork) {
+        log("已从满分作业返回作业列表（本份完成，等待你选择下一份）");
+        return;
+      }
+      log("已从满分作业返回作业列表，自动寻找下一份未完成作业…");
     }
     saveListUrl(currentListUrl());
 
@@ -21576,7 +21667,7 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
     var title = hasRec ? String(rec.title || "") : "";
     var st = hasRec ? loadState(wid) : null;
     var recDone = !!(st && st.done);
-    var ctx = { hasRec: hasRec, recDone: recDone, wid: wid, title: title, st: st };
+    var ctx = { hasRec: hasRec, recDone: recDone, wid: wid, title: title, st: st, justBack: justBack };
     if (hasRec) {
       log("作业列表页：目标 workId=" + wid + (title ? "「" + title + "」" : "") + (recDone ? "（已满分，自动找其他待做作业）" : ""));
     } else {
@@ -21641,6 +21732,7 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
 #cxfm-panel .row{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;font-size:12px}
 #cxfm-panel .badge{background:#eef4ff;color:#1d4ed8;border-radius:999px;padding:1px 8px;font-size:11px}
 #cxfm-panel .score{color:#b45309;font-weight:700}
+#cxfm-panel .quota{color:#64748b;font-size:11px;margin-left:auto;white-space:nowrap}
 #cxfm-log{white-space:pre-wrap;word-break:break-all;background:#0f172a;color:#cbd5e1;border-radius:6px;padding:6px 8px;height:126px;overflow:auto;font-family:Consolas,Menlo,monospace;font-size:11px;line-height:1.45}
 #cxfm-panel .btns{display:flex;gap:6px;margin-top:7px;flex-wrap:wrap}
 #cxfm-panel button.act{flex:1;min-width:62px;padding:5px 4px;border:1px solid #cbd5e1;background:#f8fafc;color:#1f2937;border-radius:6px;cursor:pointer;font-size:12px}
@@ -21673,7 +21765,7 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
     wrap.innerHTML = `
       <div class="hd">📝 超星满分助手 <span class="v">v${VERSION}</span><button id="cxfm-min" title="最小化">—</button></div>
       <div class="bd">
-        <div class="row"><span class="badge" id="cxfm-kind">检测中…</span><span class="score" id="cxfm-score"></span></div>
+        <div class="row"><span class="badge" id="cxfm-kind">检测中…</span><span class="score" id="cxfm-score"></span><span class="quota" id="cxfm-quota"></span></div>
         <div id="cxfm-log"></div>
         <div class="btns">
           <button class="act primary" id="cxfm-run">▶ 开始</button>
@@ -21688,15 +21780,17 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
           <label><span>Token</span><input type="password" id="cxfm-c-token" autocomplete="off" /></label>
           <label><span>满分目标</span><input type="number" id="cxfm-c-target" min="1" max="100" /></label>
           <label><span>最多轮次</span><input type="number" id="cxfm-c-max" min="1" max="12" /></label>
-          <label><span>每题间隔ms</span><input type="number" id="cxfm-c-delay" min="50" max="10000" step="50" /></label>
+          <label><span>安全间隔ms</span><input type="number" id="cxfm-c-delay" min="50" max="10000" step="50" title="仅在关闭极速批量填充后使用" /></label>
           <div class="chk">
             <label><input type="checkbox" id="cxfm-c-autorun" /> 打开页面自动运行</label>
+            <label title="检索完答案后并行覆盖全部题目，失败会自动回退逐题重试"><input type="checkbox" id="cxfm-c-fast" /> ⚡ 极速批量覆盖</label>
             <label><input type="checkbox" id="cxfm-c-autosubmit" /> 自动提交</label>
             <label><input type="checkbox" id="cxfm-c-autoredo" /> 未满分自动重做</label>
             <label><input type="checkbox" id="cxfm-c-fillonly" /> 只填不交</label>
             <label><input type="checkbox" id="cxfm-c-exam" /> 考试自动交卷</label>
             <label><input type="checkbox" id="cxfm-c-partial" /> 有题失败也提交</label>
             <label><input type="checkbox" id="cxfm-c-back" /> 满分后返回作业列表</label>
+            <label title="需要同时开启「打开页面自动运行」和「满分后返回作业列表」"><input type="checkbox" id="cxfm-c-next" /> 满分后自动下一份未完成作业</label>
           </div>
           <div class="btns"><button class="act primary" id="cxfm-c-save">保存设置</button><button class="act" id="cxfm-c-test">测试连接</button></div>
         </div>
@@ -21835,32 +21929,40 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
     set("cxfm-c-max", cfg.maxAttempts);
     set("cxfm-c-delay", cfg.delayMs);
     chk("cxfm-c-autorun", cfg.autoRun);
+    chk("cxfm-c-fast", cfg.fillFast !== false);
     chk("cxfm-c-autosubmit", cfg.autoSubmit);
     chk("cxfm-c-autoredo", cfg.autoRedo);
     chk("cxfm-c-fillonly", cfg.fillOnly);
     chk("cxfm-c-exam", cfg.examAutoSubmit);
     chk("cxfm-c-partial", cfg.allowPartialSubmit);
     chk("cxfm-c-back", cfg.autoBackToList);
+    chk("cxfm-c-next", cfg.autoNextWork !== false);
   }
 
   function saveCfgForm() {
     var val = function (id, d) { var el = document.getElementById(id); return el ? el.value : d; };
     var chk = function (id) { var el = document.getElementById(id); return el ? !!el.checked : false; };
+    var oldEp = cfg.endpoint, oldTk = cfg.token;
     cfg.endpoint = String(val("cxfm-c-endpoint", cfg.endpoint)).trim().replace(/\/+$/, "");
     cfg.token = String(val("cxfm-c-token", cfg.token)).trim();
+    if (oldEp !== cfg.endpoint || oldTk !== cfg.token) updateQuotaBadge("");
     cfg.targetScore = Math.max(1, Math.min(100, Number(val("cxfm-c-target", 100)) || 100));
     cfg.maxAttempts = Math.max(1, Math.min(12, Number(val("cxfm-c-max", 5)) || 5));
     cfg.delayMs = Math.max(50, Math.min(10000, Number(val("cxfm-c-delay", 180)) || 180));
     cfg.autoRun = chk("cxfm-c-autorun");
+    cfg.fillFast = chk("cxfm-c-fast");
     cfg.autoSubmit = chk("cxfm-c-autosubmit");
     cfg.autoRedo = chk("cxfm-c-autoredo");
     cfg.fillOnly = chk("cxfm-c-fillonly");
     cfg.examAutoSubmit = chk("cxfm-c-exam");
     cfg.allowPartialSubmit = chk("cxfm-c-partial");
     cfg.autoBackToList = chk("cxfm-c-back");
+    cfg.autoNextWork = chk("cxfm-c-next");
     saveCfg();
     lastAutoKey = "";
     log("设置已保存");
+    if (cfg.autoNextWork && !cfg.autoRun) log("提示：自动下一份需要同时开启「打开页面自动运行」");
+    if (cfg.autoNextWork && !cfg.autoBackToList) log("提示：自动下一份需要同时开启「满分后返回作业列表」");
   }
 
   function testEndpoint() {
@@ -21878,6 +21980,7 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
       data: JSON.stringify({ title: "【单选题】1+1等于几？", options: "A. 1\nB. 2\nC. 3", type: "single" }),
       timeout: 60000,
       onload: function (res) {
+        updateQuotaFromResponse(res);
         try {
           var j = JSON.parse(res.responseText);
           if (j && j.code === 1 && j.answers && j.answers[0]) log("连接成功，测试题答案：" + j.answers[0].answer);
@@ -21901,6 +22004,40 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
     var el = document.getElementById("cxfm-score");
     if (el) el.textContent = t || "";
   }
+  function parseQuotaHeaders(raw) {
+    var out = {};
+    try {
+      String(raw || "").split(/\r?\n/).forEach(function (line) {
+        var i = line.indexOf(":");
+        if (i < 0) return;
+        var k = line.slice(0, i).trim().toLowerCase();
+        var v = line.slice(i + 1).trim();
+        if (k === "x-token-limit") out.limit = v;
+        else if (k === "x-token-used") out.used = v;
+        else if (k === "x-token-remaining") out.remaining = v;
+      });
+    } catch (e) {}
+    return out;
+  }
+  function updateQuotaBadge(text) {
+    var el = document.getElementById("cxfm-quota");
+    if (el) el.textContent = text || "";
+  }
+  function updateQuotaFromResponse(res) {
+    try {
+      var q = parseQuotaHeaders((res && (res.responseHeaders || res.headers)) || "");
+      if (!q || (!q.remaining && !q.limit && !q.used)) return;
+      var text = "";
+      if (q.remaining === "unlimited") text = "额度不限";
+      else if (q.remaining != null && q.remaining !== "") {
+        text = "额度剩 " + q.remaining + " 次";
+        if (q.limit && q.limit !== "unlimited") text += "（共 " + q.limit + "）";
+      } else if (q.limit) {
+        text = "已用 " + (q.used || "?") + " 次";
+      }
+      if (text) updateQuotaBadge(text);
+    } catch (e) {}
+  }
 
   function copyDiagnostics() {
     var diag = {
@@ -21909,6 +22046,8 @@ if (/(^|\.)zjy2\.icve\.com\.cn$/i.test(location.hostname) && /^\/study(?:\/|$)/.
       pathname: location.pathname,
       kind: detectPage(),
       workId: getWorkId(),
+      fillFast: cfg.fillFast !== false,
+      autoNextWork: cfg.autoNextWork !== false,
       inIframe: window.top !== window,
       bodyTextHead: String(document.body.innerText || "").slice(0, 400),
       bodyTextTail: String(document.body.innerText || "").slice(-300),
